@@ -1,9 +1,9 @@
 {
   "austria-bavaria-summer": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8042.0,
+    "lowest": 8046.0,
     "outbound": [
       {
         "airline": "American",
@@ -37,32 +37,32 @@
     "typical_low": null
   },
   "belgium-summer": {
-    "checked_on": "2026-10-31",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8060.0,
+    "lowest": 8006.0,
     "outbound": [
       {
-        "airline": "Delta",
-        "arrive": "2027-06-04T16:09",
-        "depart": "2027-06-04T13:30",
-        "flight": "DL 3147",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 99,
-        "plane": "Boeing 737",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "Delta",
-        "arrive": "2027-06-05T07:40",
-        "depart": "2027-06-04T17:05",
-        "flight": "DL 140",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 515,
-        "plane": "Boeing 767",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T07:10",
+        "depart": "2027-06-04T18:05",
+        "flight": "AC 832",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 425,
+        "plane": "Boeing 777",
         "to": "BRU",
         "to_name": "Brussels Airport"
       }
@@ -74,10 +74,10 @@
     "typical_low": null
   },
   "florence-tuscany-summer": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8859.0,
+    "lowest": 7365.0,
     "outbound": [
       {
         "airline": "Lufthansa",
@@ -111,84 +111,10 @@
     "typical_low": null
   },
   "greece-summer": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8099.0,
-    "outbound": [
-      {
-        "airline": "American",
-        "arrive": "2027-06-04T15:59",
-        "depart": "2027-06-04T14:32",
-        "flight": "AA 3622",
-        "from": "STL",
-        "from_name": "St. Louis Lambert International Airport",
-        "minutes": 87,
-        "plane": "Embraer 170",
-        "to": "ORD",
-        "to_name": "Chicago O'Hare International Airport"
-      },
-      {
-        "airline": "American",
-        "arrive": "2027-06-05T11:00",
-        "depart": "2027-06-04T16:45",
-        "flight": "AA 160",
-        "from": "ORD",
-        "from_name": "Chicago O'Hare International Airport",
-        "minutes": 615,
-        "plane": "Boeing 787",
-        "to": "ATH",
-        "to_name": "Athens International Airport \"Eleftherios Venizelos\""
-      }
-    ],
-    "return_": "2027-06-15",
-    "short_layovers": true,
-    "trip_id": "greece-summer",
-    "typical_high": null,
-    "typical_low": null
-  },
-  "london-summer": {
-    "checked_on": "2026-11-07",
-    "depart": "2027-06-04",
-    "level": "",
-    "lowest": 7838.0,
-    "outbound": [
-      {
-        "airline": "Delta",
-        "arrive": "2027-06-04T16:50",
-        "depart": "2027-06-04T14:18",
-        "flight": "DL 2223",
-        "from": "STL",
-        "from_name": "St. Louis Lambert International Airport",
-        "minutes": 92,
-        "plane": "Boeing 717",
-        "to": "DTW",
-        "to_name": "Detroit Metropolitan Wayne County Airport"
-      },
-      {
-        "airline": "Delta",
-        "arrive": "2027-06-05T07:10",
-        "depart": "2027-06-04T18:45",
-        "flight": "DL 16",
-        "from": "DTW",
-        "from_name": "Detroit Metropolitan Wayne County Airport",
-        "minutes": 445,
-        "plane": "Airbus A330-900neo",
-        "to": "LHR",
-        "to_name": "Heathrow Airport"
-      }
-    ],
-    "return_": "2027-06-14",
-    "short_layovers": true,
-    "trip_id": "london-summer",
-    "typical_high": null,
-    "typical_low": null
-  },
-  "milan-lake-como-summer": {
-    "checked_on": "2026-10-31",
-    "depart": "2027-06-04",
-    "level": "",
-    "lowest": 8220.0,
+    "lowest": 8229.0,
     "outbound": [
       {
         "airline": "Lufthansa",
@@ -204,13 +130,87 @@
       },
       {
         "airline": "Lufthansa",
-        "arrive": "2027-06-05T10:15",
-        "depart": "2027-06-05T08:55",
-        "flight": "LH 248",
+        "arrive": "2027-06-05T13:20",
+        "depart": "2027-06-05T09:30",
+        "flight": "LH 1280",
         "from": "FRA",
         "from_name": "Frankfurt Airport",
-        "minutes": 80,
-        "plane": "Airbus A320neo",
+        "minutes": 170,
+        "plane": "Airbus A320",
+        "to": "ATH",
+        "to_name": "Athens International Airport \"Eleftherios Venizelos\""
+      }
+    ],
+    "return_": "2027-06-15",
+    "short_layovers": true,
+    "trip_id": "greece-summer",
+    "typical_high": null,
+    "typical_low": null
+  },
+  "london-summer": {
+    "checked_on": "2026-11-28",
+    "depart": "2027-06-04",
+    "level": "",
+    "lowest": 7373.0,
+    "outbound": [
+      {
+        "airline": "Delta",
+        "arrive": "2027-06-04T19:54",
+        "depart": "2027-06-04T17:15",
+        "flight": "DL 3139",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 99,
+        "plane": "Boeing 737",
+        "to": "ATL",
+        "to_name": "Hartsfield-Jackson Atlanta International Airport"
+      },
+      {
+        "airline": "Delta",
+        "arrive": "2027-06-05T11:20",
+        "depart": "2027-06-04T21:55",
+        "flight": "DL 32",
+        "from": "ATL",
+        "from_name": "Hartsfield-Jackson Atlanta International Airport",
+        "minutes": 505,
+        "plane": "Boeing 767",
+        "to": "LHR",
+        "to_name": "Heathrow Airport"
+      }
+    ],
+    "return_": "2027-06-14",
+    "short_layovers": true,
+    "trip_id": "london-summer",
+    "typical_high": null,
+    "typical_low": null
+  },
+  "milan-lake-como-summer": {
+    "checked_on": "2026-11-28",
+    "depart": "2027-06-04",
+    "level": "",
+    "lowest": 8108.0,
+    "outbound": [
+      {
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+      },
+      {
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T10:20",
+        "depart": "2027-06-04T20:50",
+        "flight": "AC 894",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 450,
+        "plane": "Airbus A330",
         "to": "MXP",
         "to_name": "Milano Malpensa Airport"
       }
@@ -222,10 +222,10 @@
     "typical_low": null
   },
   "nice-riviera": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8507.0,
+    "lowest": 8502.0,
     "outbound": [
       {
         "airline": "American",
@@ -259,10 +259,10 @@
     "typical_low": null
   },
   "paris-versailles": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7207.0,
+    "lowest": 7191.0,
     "outbound": [
       {
         "airline": "Icelandair",
@@ -296,32 +296,32 @@
     "typical_low": null
   },
   "portugal-azores-summer": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7635.0,
+    "lowest": 7620.0,
     "outbound": [
       {
-        "airline": "United",
-        "arrive": "2027-06-04T15:15",
-        "depart": "2027-06-04T11:45",
-        "flight": "UA 3478",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 150,
-        "plane": "Embraer 175",
-        "to": "EWR",
-        "to_name": "Newark Liberty International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "United",
-        "arrive": "2027-06-05T06:55",
-        "depart": "2027-06-04T18:50",
-        "flight": "UA 238",
-        "from": "EWR",
-        "from_name": "Newark Liberty International Airport",
-        "minutes": 425,
-        "plane": "Boeing 757",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T08:30",
+        "depart": "2027-06-04T20:50",
+        "flight": "AC 928",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 400,
+        "plane": "Airbus A321neo",
         "to": "OPO",
         "to_name": "Francisco S\u00e1 Carneiro Airport"
       }
@@ -333,32 +333,32 @@
     "typical_low": null
   },
   "rome-summer": {
-    "checked_on": "2026-10-31",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8283.0,
+    "lowest": 8173.0,
     "outbound": [
       {
-        "airline": "British Airways",
-        "arrive": "2027-06-05T11:35",
-        "depart": "2027-06-04T21:35",
-        "flight": "BA 220",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 480,
-        "plane": "Boeing 787",
-        "to": "LHR",
-        "to_name": "Heathrow Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "British Airways",
-        "arrive": "2027-06-05T19:20",
-        "depart": "2027-06-05T15:35",
-        "flight": "BA 560",
-        "from": "LHR",
-        "from_name": "Heathrow Airport",
-        "minutes": 165,
-        "plane": "Airbus A320neo",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T09:15",
+        "depart": "2027-06-04T19:10",
+        "flight": "AC 892",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 485,
+        "plane": "Boeing 777",
         "to": "FCO",
         "to_name": "Leonardo da Vinci International Airport"
       }
@@ -370,32 +370,32 @@
     "typical_low": null
   },
   "spain-barcelona-madrid": {
-    "checked_on": "2026-11-07",
+    "checked_on": "2026-11-28",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8203.0,
+    "lowest": 7706.0,
     "outbound": [
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T07:25",
-        "depart": "2027-06-04T15:30",
-        "flight": "LH 449",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 535,
-        "plane": "Airbus A330",
-        "to": "FRA",
-        "to_name": "Frankfurt Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T11:55",
-        "depart": "2027-06-05T09:50",
-        "flight": "LH 1126",
-        "from": "FRA",
-        "from_name": "Frankfurt Airport",
-        "minutes": 125,
-        "plane": "Airbus A321neo",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T08:00",
+        "depart": "2027-06-04T18:35",
+        "flight": "AC 822",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 445,
+        "plane": "Airbus A330",
         "to": "BCN",
         "to_name": "Josep Tarradellas Barcelona-El Prat Airport"
       }

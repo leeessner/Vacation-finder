@@ -7,6 +7,14 @@
     "last_fired": "2026-10-31",
     "last_price": 12152.0
   },
+  "belgium-summer:cheap_percentile": {
+    "last_fired": "2026-11-28",
+    "last_price": 13800.0
+  },
+  "florence-tuscany-summer:cheap_percentile": {
+    "last_fired": "2026-11-28",
+    "last_price": 14306.0
+  },
   "greece-summer:all_time_low": {
     "last_fired": "2026-10-22",
     "last_price": 700.0
@@ -14,6 +22,10 @@
   "london-summer:all_time_low": {
     "last_fired": "2026-10-31",
     "last_price": 13313.0
+  },
+  "london-summer:cheap_percentile": {
+    "last_fired": "2026-11-28",
+    "last_price": 13484.0
   },
   "milan-lake-como-summer:all_time_low": {
     "last_fired": "2026-11-07",
