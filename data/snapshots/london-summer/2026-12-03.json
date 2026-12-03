@@ -1,0 +1,130 @@
+{
+  "trip_id": "london-summer",
+  "captured_at": "2026-12-03T16:08:22.029101+00:00",
+  "queries_made": 3,
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
+  "quotes": [
+    {
+      "trip_id": "london-summer",
+      "destination": "LHR \u2192 YRK \u2192 MNH",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-14",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "LHR",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-14",
+        "total_price": 7373.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "airline": "Delta",
+            "arrive": "2027-06-04T19:54",
+            "depart": "2027-06-04T17:15",
+            "flight": "DL 3139",
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "minutes": 99,
+            "plane": "Boeing 737",
+            "to": "ATL",
+            "to_name": "Hartsfield-Jackson Atlanta International Airport"
+          },
+          {
+            "airline": "Delta",
+            "arrive": "2027-06-05T11:20",
+            "depart": "2027-06-04T21:55",
+            "flight": "DL 32",
+            "from": "ATL",
+            "from_name": "Hartsfield-Jackson Atlanta International Airport",
+            "minutes": 505,
+            "plane": "Boeing 767",
+            "to": "LHR",
+            "to_name": "Heathrow Airport"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "LHR \u2192 YRK \u2192 MNH",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-14",
+        "property_name": "Modern Home in Battersea for 4 People (6n) + Superb citycentre new built flat and gym (2n) + Premier Inn Manchester (Cheadle) hotel (1n)",
+        "total_price": 2311.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 9,
+        "rating": 4.0,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 3800.0,
+      "ground_notes": "Plan's fixed costs: Tower, palaces, trains to York and Manchester, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 7373.0,
+      "lodging_cost": 2311.0,
+      "total_cost": 13484.0,
+      "is_complete": true,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)",
+        "hotel price checked 5 day(s) ago",
+        "hotel price checked 5 day(s) ago",
+        "hotel price checked 5 day(s) ago"
+      ]
+    },
+    {
+      "trip_id": "london-summer",
+      "destination": "LHR \u2192 YRK \u2192 MNH",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-06-30",
+      "nights": 9,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3800.0,
+      "ground_notes": "Plan's fixed costs: Tower, palaces, trains to York and Manchester, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3800.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for London, UK, York, UK, Manchester airport hotel"
+      ]
+    },
+    {
+      "trip_id": "london-summer",
+      "destination": "LHR \u2192 YRK \u2192 MNH",
+      "depart_date": "2027-07-08",
+      "return_date": "2027-07-17",
+      "nights": 9,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3800.0,
+      "ground_notes": "Plan's fixed costs: Tower, palaces, trains to York and Manchester, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3800.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for London, UK, York, UK, Manchester airport hotel"
+      ]
+    }
+  ]
+}
