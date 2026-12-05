@@ -1,0 +1,226 @@
+{
+  "trip_id": "austria-bavaria-summer",
+  "captured_at": "2026-12-05T21:41:02.553484+00:00",
+  "queries_made": 5,
+  "errors": [],
+  "quotes": [
+    {
+      "trip_id": "austria-bavaria-summer",
+      "destination": "MUC \u2192 SZG \u2192 MAH",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-15",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "MUC",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-15",
+        "total_price": 8010.0,
+        "currency": "USD",
+        "carriers": [
+          "Air Canada",
+          "Lufthansa"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20MUC%20from%20STL%20on%202027-06-04%20through%202027-06-15",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "depart": "2027-06-04T12:45",
+            "arrive": "2027-06-04T16:26",
+            "minutes": 161,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A220-300 Passenger"
+          },
+          {
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "to": "MUC",
+            "to_name": "Munich International Airport",
+            "depart": "2027-06-04T20:40",
+            "arrive": "2027-06-05T09:55",
+            "minutes": 435,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A350"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "MUC \u2192 SZG \u2192 MAH",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-15",
+        "property_name": "INNSiDE by Meli\u00e1 M\u00fcnchen Parkstadt Schwabing (5n) + Dachsteink\u00f6nig, Gosau (estimate) (4n) + Hotel NH M\u00fcnchen Airport (1n)",
+        "total_price": 7796.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 10,
+        "rating": 4.0,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "estimate+google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 2750.0,
+      "ground_notes": "Plan's fixed costs: tickets, trains, 5-day car, food in Munich (resort meals are included)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8010.0,
+      "lodging_cost": 7796.0,
+      "total_cost": 18556.0,
+      "is_complete": true,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "Dachsteink\u00f6nig: an estimate (\u2248\u20ac4,600 for 4 nights all-inclusive), not a tracked price \u2014 replace with the resort's quote"
+      ]
+    },
+    {
+      "trip_id": "austria-bavaria-summer",
+      "destination": "MUC \u2192 SZG \u2192 MAH",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-01",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "MUC",
+        "depart_date": "2027-06-20",
+        "return_date": "2027-07-01",
+        "total_price": 7362.0,
+        "currency": "USD",
+        "carriers": [
+          "American",
+          "Condor"
+        ],
+        "stops_out": 2,
+        "stops_back": null,
+        "source": "google_flights_extra_stop",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20MUC%20from%20STL%20on%202027-06-20%20through%202027-07-01",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "BOS",
+            "to_name": "Boston Logan International Airport",
+            "depart": "2027-06-20T09:45",
+            "arrive": "2027-06-20T13:30",
+            "minutes": 165,
+            "airline": "",
+            "flight": "",
+            "plane": "Embraer 175"
+          },
+          {
+            "from": "BOS",
+            "from_name": "Boston Logan International Airport",
+            "to": "FRA",
+            "to_name": "Frankfurt Airport",
+            "depart": "2027-06-20T16:30",
+            "arrive": "2027-06-21T05:45",
+            "minutes": 435,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A330-900neo"
+          },
+          {
+            "from": "FRA",
+            "from_name": "Frankfurt Airport",
+            "to": "MUC",
+            "to_name": "Munich International Airport",
+            "depart": "2027-06-21T07:10",
+            "arrive": "2027-06-21T08:10",
+            "minutes": 60,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A320"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 2750.0,
+      "ground_notes": "Plan's fixed costs: tickets, trains, 5-day car, food in Munich (resort meals are included)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 7362.0,
+      "lodging_cost": 0.0,
+      "total_cost": 10112.0,
+      "is_complete": false,
+      "notes": [
+        "airfare allows one more stop than your limit \u2014 none was found within it",
+        "Dachsteink\u00f6nig: an estimate (\u2248\u20ac4,600 for 4 nights all-inclusive), not a tracked price \u2014 replace with the resort's quote",
+        "no lodging price yet for Munich, Germany, Munich airport hotel"
+      ]
+    },
+    {
+      "trip_id": "austria-bavaria-summer",
+      "destination": "MUC \u2192 SZG \u2192 MAH",
+      "depart_date": "2027-07-07",
+      "return_date": "2027-07-17",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "MUC",
+        "depart_date": "2027-07-06",
+        "return_date": "2027-07-17",
+        "total_price": 9456.0,
+        "currency": "USD",
+        "carriers": [
+          "United"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20MUC%20from%20STL%20on%202027-07-06%20through%202027-07-17",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "ORD",
+            "to_name": "Chicago O'Hare International Airport",
+            "depart": "2027-07-06T13:27",
+            "arrive": "2027-07-06T14:55",
+            "minutes": 88,
+            "airline": "",
+            "flight": "",
+            "plane": "Embraer 175"
+          },
+          {
+            "from": "ORD",
+            "from_name": "Chicago O'Hare International Airport",
+            "to": "MUC",
+            "to_name": "Munich International Airport",
+            "depart": "2027-07-06T18:05",
+            "arrive": "2027-07-07T09:40",
+            "minutes": 515,
+            "airline": "",
+            "flight": "",
+            "plane": "Boeing 787"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 2750.0,
+      "ground_notes": "Plan's fixed costs: tickets, trains, 5-day car, food in Munich (resort meals are included)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 9456.0,
+      "lodging_cost": 0.0,
+      "total_cost": 12206.0,
+      "is_complete": false,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "Dachsteink\u00f6nig: an estimate (\u2248\u20ac4,600 for 4 nights all-inclusive), not a tracked price \u2014 replace with the resort's quote",
+        "no lodging price yet for Munich, Germany, Munich airport hotel"
+      ]
+    }
+  ]
+}

@@ -1,46 +1,19 @@
 {
   "austria-bavaria-summer": {
     "arrive_at": "MUC",
-    "basis": "An estimate. Google Flights' first page on Dec 04 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "An estimate. Google Flights' first page on Dec 05 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [
       "Air Canada",
       "Lufthansa"
     ],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MUC",
-    "inbound": [
-      {
-        "airline": "",
-        "arrive": "2027-06-15T13:40",
-        "depart": "2027-06-15T12:30",
-        "flight": "",
-        "from": "MUC",
-        "from_name": "Munich International Airport",
-        "minutes": 130,
-        "plane": "Airbus A320",
-        "to": "LHR",
-        "to_name": "Heathrow Airport"
-      },
-      {
-        "airline": "",
-        "arrive": "2027-06-15T19:30",
-        "depart": "2027-06-15T16:25",
-        "flight": "",
-        "from": "LHR",
-        "from_name": "Heathrow Airport",
-        "minutes": 545,
-        "plane": "Boeing 787",
-        "to": "STL",
-        "to_name": "St. Louis Lambert International Airport"
-      }
-    ],
-    "inbound_airlines": [
-      "British Airways"
-    ],
+    "inbound": [],
+    "inbound_airlines": [],
     "origin": "STL",
     "outbound": [
       {
@@ -68,17 +41,17 @@
         "to_name": "Munich International Airport"
       }
     ],
-    "price": 8016.0,
+    "price": 8010.0,
     "return_date": "2027-06-15",
     "source": "google_flights_scaled"
   },
   "belgium-summer": {
     "arrive_at": "BRU",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "BRU",
@@ -111,49 +84,22 @@
         "to_name": "Brussels Airport"
       }
     ],
-    "price": 8006.0,
+    "price": 8001.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "florence-tuscany-summer": {
     "arrive_at": "FLR",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-13",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "FCO",
-    "inbound": [
-      {
-        "airline": "",
-        "arrive": "2027-06-13T14:54",
-        "depart": "2027-06-13T09:45",
-        "flight": "",
-        "from": "FCO",
-        "from_name": "Leonardo da Vinci International Airport",
-        "minutes": 669,
-        "plane": "Airbus A330-900neo",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
-      },
-      {
-        "airline": "",
-        "arrive": "2027-06-13T18:01",
-        "depart": "2027-06-13T17:20",
-        "flight": "",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 101,
-        "plane": "Boeing 737",
-        "to": "STL",
-        "to_name": "St. Louis Lambert International Airport"
-      }
-    ],
-    "inbound_airlines": [
-      "Delta"
-    ],
+    "inbound": [],
+    "inbound_airlines": [],
     "origin": "STL",
     "outbound": [
       {
@@ -181,19 +127,19 @@
         "to_name": "Amerigo Vespucci Airport"
       }
     ],
-    "price": 7365.0,
+    "price": 7853.0,
     "return_date": "2027-06-13",
     "source": "google_flights_weekly"
   },
   "greece-summer": {
     "arrive_at": "ATH",
-    "basis": "An estimate. Google Flights' first page on Dec 04 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "An estimate. Google Flights' first page on Dec 05 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [
       "American"
     ],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "ATH",
@@ -259,140 +205,126 @@
   },
   "london-summer": {
     "arrive_at": "LHR",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MAN",
+    "inbound": [],
+    "inbound_airlines": [],
+    "origin": "STL",
+    "outbound": [
+      {
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+      },
+      {
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T06:30",
+        "depart": "2027-06-04T18:40",
+        "flight": "AC 864",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 410,
+        "plane": "Airbus A330",
+        "to": "LHR",
+        "to_name": "Heathrow Airport"
+      }
+    ],
+    "price": 7808.0,
+    "return_date": "2027-06-14",
+    "source": "google_flights_weekly"
+  },
+  "milan-lake-como-summer": {
+    "arrive_at": "MXP",
+    "basis": "An estimate. Google Flights' first page on Dec 05 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "carriers": [
+      "American"
+    ],
+    "check_in": "2027-06-05",
+    "check_out": "2027-06-14",
+    "checked_on": "2026-12-05",
+    "currency": "USD",
+    "depart_date": "2027-06-04",
+    "home_from": "MXP",
     "inbound": [
       {
         "airline": "",
-        "arrive": "2027-06-14T19:10",
-        "depart": "2027-06-14T14:55",
+        "arrive": "2027-06-14T18:35",
+        "depart": "2027-06-14T14:20",
         "flight": "",
-        "from": "MAN",
-        "from_name": "Manchester Airport",
-        "minutes": 555,
-        "plane": "Airbus A330-900neo",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
+        "from": "MXP",
+        "from_name": "Milano Malpensa Airport",
+        "minutes": 615,
+        "plane": "Boeing 787",
+        "to": "MIA",
+        "to_name": "Miami International Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-06-14T23:39",
-        "depart": "2027-06-14T22:55",
+        "arrive": "2027-06-14T22:58",
+        "depart": "2027-06-14T20:53",
         "flight": "",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 104,
+        "from": "MIA",
+        "from_name": "Miami International Airport",
+        "minutes": 185,
         "plane": "Boeing 737",
         "to": "STL",
         "to_name": "St. Louis Lambert International Airport"
       }
     ],
     "inbound_airlines": [
-      "Virgin Atlantic",
-      "Delta"
+      "American"
     ],
-    "origin": "STL",
-    "outbound": [
-      {
-        "airline": "Delta",
-        "arrive": "2027-06-04T19:54",
-        "depart": "2027-06-04T17:15",
-        "flight": "DL 3139",
-        "from": "STL",
-        "from_name": "St. Louis Lambert International Airport",
-        "minutes": 99,
-        "plane": "Boeing 737",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
-      },
-      {
-        "airline": "Delta",
-        "arrive": "2027-06-05T11:20",
-        "depart": "2027-06-04T21:55",
-        "flight": "DL 32",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 505,
-        "plane": "Boeing 767",
-        "to": "LHR",
-        "to_name": "Heathrow Airport"
-      }
-    ],
-    "price": 7373.0,
-    "return_date": "2027-06-14",
-    "source": "google_flights_weekly"
-  },
-  "milan-lake-como-summer": {
-    "arrive_at": "MXP",
-    "basis": "The cheapest fare for all 6 travellers on Dec 04 once one more stop than your limit was allowed; none was found within it. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
-    "carriers": [
-      "American",
-      "Condor"
-    ],
-    "check_in": "2027-07-08",
-    "check_out": "2027-07-17",
-    "checked_on": "2026-12-04",
-    "currency": "USD",
-    "depart_date": "2027-07-07",
-    "home_from": "MXP",
-    "inbound": [],
-    "inbound_airlines": [],
     "origin": "STL",
     "outbound": [
       {
         "airline": "",
-        "arrive": "2027-07-07T13:24",
-        "depart": "2027-07-07T09:39",
+        "arrive": "2027-06-04T14:50",
+        "depart": "2027-06-04T11:04",
         "flight": "",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 165,
+        "minutes": 166,
         "plane": "Embraer 175",
-        "to": "BOS",
-        "to_name": "Boston Logan International Airport"
+        "to": "MIA",
+        "to_name": "Miami International Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-07-08T05:45",
-        "depart": "2027-07-07T16:30",
+        "arrive": "2027-06-05T11:30",
+        "depart": "2027-06-04T19:50",
         "flight": "",
-        "from": "BOS",
-        "from_name": "Boston Logan International Airport",
-        "minutes": 435,
-        "plane": "Airbus A330-900neo",
-        "to": "FRA",
-        "to_name": "Frankfurt Airport"
-      },
-      {
-        "airline": "",
-        "arrive": "2027-07-08T11:00",
-        "depart": "2027-07-08T09:40",
-        "flight": "",
-        "from": "FRA",
-        "from_name": "Frankfurt Airport",
-        "minutes": 80,
-        "plane": "Embraer 190",
+        "from": "MIA",
+        "from_name": "Miami International Airport",
+        "minutes": 580,
+        "plane": "Boeing 787",
         "to": "MXP",
         "to_name": "Milano Malpensa Airport"
       }
     ],
-    "price": 7776.0,
-    "return_date": "2027-07-17",
-    "source": "google_flights_extra_stop"
+    "price": 8568.0,
+    "return_date": "2027-06-14",
+    "source": "google_flights_scaled"
   },
   "nice-riviera": {
     "arrive_at": "NCE",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "NCE",
@@ -431,33 +363,34 @@
   },
   "paris-versailles": {
     "arrive_at": "CDG",
-    "basis": "An estimate. Google Flights' first page on Dec 04 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "The cheapest fare for all 6 travellers on Dec 05 once one more stop than your limit was allowed; none was found within it. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [
-      "Icelandair"
+      "American",
+      "Condor"
     ],
     "check_in": "2027-06-21",
     "check_out": "2027-06-30",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-20",
     "home_from": "CDG",
     "inbound": [
       {
         "airline": "",
-        "arrive": "2027-06-30T17:35",
-        "depart": "2027-06-30T14:10",
+        "arrive": "2027-06-30T19:25",
+        "depart": "2027-06-30T15:40",
         "flight": "",
         "from": "CDG",
         "from_name": "A\u00e9roport de Paris-Charles de Gaulle",
-        "minutes": 565,
-        "plane": "Boeing 777",
+        "minutes": 585,
+        "plane": "Boeing 767",
         "to": "ATL",
         "to_name": "Hartsfield-Jackson Atlanta International Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-06-30T20:49",
-        "depart": "2027-06-30T20:05",
+        "arrive": "2027-06-30T23:39",
+        "depart": "2027-06-30T22:55",
         "flight": "",
         "from": "ATL",
         "from_name": "Hartsfield-Jackson Atlanta International Airport",
@@ -468,79 +401,63 @@
       }
     ],
     "inbound_airlines": [
-      "Air France",
       "Delta"
     ],
     "origin": "STL",
     "outbound": [
       {
         "airline": "",
-        "arrive": "2027-06-21T08:20",
-        "depart": "2027-06-20T20:45",
+        "arrive": "2027-06-20T13:30",
+        "depart": "2027-06-20T09:45",
         "flight": "",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 395,
-        "plane": "Boeing 737MAX 8 Passenger",
-        "to": "KEF",
-        "to_name": "Keflav\u00edk International Airport"
+        "minutes": 165,
+        "plane": "Embraer 175",
+        "to": "BOS",
+        "to_name": "Boston Logan International Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-06-21T16:15",
-        "depart": "2027-06-21T10:50",
+        "arrive": "2027-06-21T05:45",
+        "depart": "2027-06-20T16:30",
         "flight": "",
-        "from": "KEF",
-        "from_name": "Keflav\u00edk International Airport",
-        "minutes": 205,
+        "from": "BOS",
+        "from_name": "Boston Logan International Airport",
+        "minutes": 435,
+        "plane": "Airbus A330-900neo",
+        "to": "FRA",
+        "to_name": "Frankfurt Airport"
+      },
+      {
+        "airline": "",
+        "arrive": "2027-06-21T10:40",
+        "depart": "2027-06-21T09:20",
+        "flight": "",
+        "from": "FRA",
+        "from_name": "Frankfurt Airport",
+        "minutes": 80,
         "plane": "Airbus A320neo",
         "to": "CDG",
         "to_name": "A\u00e9roport de Paris-Charles de Gaulle"
       }
     ],
-    "price": 7170.0,
+    "price": 6924.0,
     "return_date": "2027-06-30",
-    "source": "google_flights_scaled"
+    "source": "google_flights_extra_stop"
   },
   "portugal-azores-summer": {
     "arrive_at": "OPO",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "LIS",
-    "inbound": [
-      {
-        "airline": "",
-        "arrive": "2027-06-15T15:20",
-        "depart": "2027-06-15T12:20",
-        "flight": "",
-        "from": "LIS",
-        "from_name": "Lisbon Airport",
-        "minutes": 480,
-        "plane": "Boeing 777",
-        "to": "IAD",
-        "to_name": "Dulles International Airport"
-      },
-      {
-        "airline": "",
-        "arrive": "2027-06-15T18:38",
-        "depart": "2027-06-15T17:15",
-        "flight": "",
-        "from": "IAD",
-        "from_name": "Dulles International Airport",
-        "minutes": 143,
-        "plane": "Bombardier Regional Jet 550",
-        "to": "STL",
-        "to_name": "St. Louis Lambert International Airport"
-      }
-    ],
-    "inbound_airlines": [
-      "United"
-    ],
+    "inbound": [],
+    "inbound_airlines": [],
     "origin": "STL",
     "outbound": [
       {
@@ -568,89 +485,89 @@
         "to_name": "Francisco S\u00e1 Carneiro Airport"
       }
     ],
-    "price": 7620.0,
+    "price": 7616.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   },
   "rome-summer": {
     "arrive_at": "FCO",
-    "basis": "An estimate. Google Flights' first page on Dec 04 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "An estimate. Google Flights' first page on Dec 05 showed no fares for 6 travellers, which is common for big parties on long-haul routes. So the tracker priced a smaller party (at most 1 stop(s) each way) and multiplied that per-person fare by 6. Children's economy fares to Europe are usually close to adult fares, so this is a fair guide, but it doesn't include checked bags. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [
-      "American"
+      "Lufthansa"
     ],
-    "check_in": "2027-07-10",
-    "check_out": "2027-07-17",
-    "checked_on": "2026-12-04",
+    "check_in": "2027-06-05",
+    "check_out": "2027-06-12",
+    "checked_on": "2026-12-05",
     "currency": "USD",
-    "depart_date": "2027-07-09",
+    "depart_date": "2027-06-04",
     "home_from": "FCO",
     "inbound": [
       {
         "airline": "",
-        "arrive": "2027-07-17T18:33",
-        "depart": "2027-07-17T13:10",
+        "arrive": "2027-06-12T18:05",
+        "depart": "2027-06-12T13:30",
         "flight": "",
         "from": "FCO",
         "from_name": "Leonardo da Vinci International Airport",
-        "minutes": 683,
-        "plane": "Airbus A330-900neo",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
+        "minutes": 635,
+        "plane": "Boeing 777",
+        "to": "MIA",
+        "to_name": "Miami International Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-07-17T23:39",
-        "depart": "2027-07-17T22:55",
+        "arrive": "2027-06-12T22:58",
+        "depart": "2027-06-12T20:53",
         "flight": "",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 104,
+        "from": "MIA",
+        "from_name": "Miami International Airport",
+        "minutes": 185,
         "plane": "Boeing 737",
         "to": "STL",
         "to_name": "St. Louis Lambert International Airport"
       }
     ],
     "inbound_airlines": [
-      "Delta"
+      "American"
     ],
     "origin": "STL",
     "outbound": [
       {
         "airline": "",
-        "arrive": "2027-07-09T15:33",
-        "depart": "2027-07-09T12:35",
+        "arrive": "2027-06-05T07:25",
+        "depart": "2027-06-04T15:30",
         "flight": "",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 118,
-        "plane": "Airbus A319",
-        "to": "CLT",
-        "to_name": "Charlotte Douglas International Airport"
+        "minutes": 535,
+        "plane": "Airbus A330",
+        "to": "FRA",
+        "to_name": "Frankfurt Airport"
       },
       {
         "airline": "",
-        "arrive": "2027-07-10T10:20",
-        "depart": "2027-07-09T19:05",
+        "arrive": "2027-06-05T14:10",
+        "depart": "2027-06-05T12:20",
         "flight": "",
-        "from": "CLT",
-        "from_name": "Charlotte Douglas International Airport",
-        "minutes": 555,
-        "plane": "Boeing 777",
+        "from": "FRA",
+        "from_name": "Frankfurt Airport",
+        "minutes": 110,
+        "plane": "Airbus A320",
         "to": "FCO",
         "to_name": "Leonardo da Vinci International Airport"
       }
     ],
-    "price": 6921.0,
-    "return_date": "2027-07-17",
+    "price": 8313.0,
+    "return_date": "2027-06-12",
     "source": "google_flights_scaled"
   },
   "spain-barcelona-madrid": {
     "arrive_at": "BCN",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 04, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 05, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MAD",
@@ -710,7 +627,7 @@
         "to_name": "Josep Tarradellas Barcelona-El Prat Airport"
       }
     ],
-    "price": 7706.0,
+    "price": 7701.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   }

@@ -8,8 +8,8 @@
     "last_price": 12152.0
   },
   "belgium-summer:cheap_percentile": {
-    "last_fired": "2026-11-28",
-    "last_price": 13800.0
+    "last_fired": "2026-12-05",
+    "last_price": 13765.0
   },
   "florence-tuscany-summer:cheap_percentile": {
     "last_fired": "2026-11-28",
@@ -52,8 +52,8 @@
     "last_price": 900.0
   },
   "rome-summer:cheap_percentile": {
-    "last_fired": "2026-11-05",
-    "last_price": 11903.0
+    "last_fired": "2026-12-05",
+    "last_price": 11503.0
   },
   "rome-summer:price_drop": {
     "last_fired": "2026-10-31",

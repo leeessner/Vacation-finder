@@ -1,31 +1,31 @@
 {
   "austria-bavaria-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8046.0,
+    "lowest": 8009.0,
     "outbound": [
       {
-        "airline": "American",
-        "arrive": "2027-06-04T15:37",
-        "depart": "2027-06-04T12:42",
-        "flight": "AA 2958",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 115,
-        "plane": "Airbus A319",
-        "to": "CLT",
-        "to_name": "Charlotte Douglas International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "American",
-        "arrive": "2027-06-05T07:10",
-        "depart": "2027-06-04T16:20",
-        "flight": "AA 784",
-        "from": "CLT",
-        "from_name": "Charlotte Douglas International Airport",
-        "minutes": 530,
-        "plane": "Boeing 777",
+        "airline": "Lufthansa",
+        "arrive": "2027-06-05T09:55",
+        "depart": "2027-06-04T20:40",
+        "flight": "LH 475",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 435,
+        "plane": "Airbus A350",
         "to": "MUC",
         "to_name": "Munich International Airport"
       }
@@ -37,10 +37,10 @@
     "typical_low": null
   },
   "belgium-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8006.0,
+    "lowest": 8001.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -74,10 +74,10 @@
     "typical_low": null
   },
   "florence-tuscany-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7365.0,
+    "lowest": 7853.0,
     "outbound": [
       {
         "airline": "Lufthansa",
@@ -111,32 +111,32 @@
     "typical_low": null
   },
   "greece-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8229.0,
+    "lowest": 7741.0,
     "outbound": [
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T07:25",
-        "depart": "2027-06-04T15:30",
-        "flight": "LH 449",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 535,
-        "plane": "Airbus A330",
-        "to": "FRA",
-        "to_name": "Frankfurt Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T13:20",
-        "depart": "2027-06-05T09:30",
-        "flight": "LH 1280",
-        "from": "FRA",
-        "from_name": "Frankfurt Airport",
-        "minutes": 170,
-        "plane": "Airbus A320",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T10:10",
+        "depart": "2027-06-04T18:10",
+        "flight": "AC 898",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 540,
+        "plane": "Boeing 777",
         "to": "ATH",
         "to_name": "Athens International Airport \"Eleftherios Venizelos\""
       }
@@ -148,32 +148,32 @@
     "typical_low": null
   },
   "london-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7373.0,
+    "lowest": 7808.0,
     "outbound": [
       {
-        "airline": "Delta",
-        "arrive": "2027-06-04T19:54",
-        "depart": "2027-06-04T17:15",
-        "flight": "DL 3139",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 99,
-        "plane": "Boeing 737",
-        "to": "ATL",
-        "to_name": "Hartsfield-Jackson Atlanta International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "Delta",
-        "arrive": "2027-06-05T11:20",
-        "depart": "2027-06-04T21:55",
-        "flight": "DL 32",
-        "from": "ATL",
-        "from_name": "Hartsfield-Jackson Atlanta International Airport",
-        "minutes": 505,
-        "plane": "Boeing 767",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T06:30",
+        "depart": "2027-06-04T18:40",
+        "flight": "AC 864",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 410,
+        "plane": "Airbus A330",
         "to": "LHR",
         "to_name": "Heathrow Airport"
       }
@@ -185,10 +185,10 @@
     "typical_low": null
   },
   "milan-lake-como-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8108.0,
+    "lowest": 8106.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -259,10 +259,10 @@
     "typical_low": null
   },
   "paris-versailles": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7191.0,
+    "lowest": 7180.0,
     "outbound": [
       {
         "airline": "Icelandair",
@@ -296,10 +296,10 @@
     "typical_low": null
   },
   "portugal-azores-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7620.0,
+    "lowest": 7616.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -333,10 +333,10 @@
     "typical_low": null
   },
   "rome-summer": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8173.0,
+    "lowest": 8169.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -370,10 +370,10 @@
     "typical_low": null
   },
   "spain-barcelona-madrid": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-05",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7706.0,
+    "lowest": 7701.0,
     "outbound": [
       {
         "airline": "Air Canada",
