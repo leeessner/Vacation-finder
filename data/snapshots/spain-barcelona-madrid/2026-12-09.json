@@ -1,0 +1,129 @@
+{
+  "trip_id": "spain-barcelona-madrid",
+  "captured_at": "2026-12-09T00:24:24.481139+00:00",
+  "queries_made": 3,
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
+  "quotes": [
+    {
+      "trip_id": "spain-barcelona-madrid",
+      "destination": "BCN \u2192 MAD",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-15",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "BCN",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-15",
+        "total_price": 7701.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "airline": "Air Canada",
+            "arrive": "2027-06-04T16:26",
+            "depart": "2027-06-04T12:45",
+            "flight": "AC 1564",
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "minutes": 161,
+            "plane": "Airbus A220-300 Passenger",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+          },
+          {
+            "airline": "Air Canada",
+            "arrive": "2027-06-05T08:00",
+            "depart": "2027-06-04T18:35",
+            "flight": "AC 822",
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "minutes": 445,
+            "plane": "Airbus A330",
+            "to": "BCN",
+            "to_name": "Josep Tarradellas Barcelona-El Prat Airport"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "BCN \u2192 MAD",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-15",
+        "property_name": "RamblasRentals Chic & Spacious Flat Pool Table 15M Ramblas - Parking - Wifi (5n) + Luxury Apartment museum mile. Air condicioning (5n)",
+        "total_price": 3232.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 10,
+        "rating": 4.069231,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: tickets, AVE and Segovia trains, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 7701.0,
+      "lodging_cost": 3232.0,
+      "total_cost": 14083.0,
+      "is_complete": true,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)",
+        "hotel price checked 4 day(s) ago",
+        "hotel price checked 4 day(s) ago"
+      ]
+    },
+    {
+      "trip_id": "spain-barcelona-madrid",
+      "destination": "BCN \u2192 MAD",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-01",
+      "nights": 10,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: tickets, AVE and Segovia trains, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3150.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for Barcelona, Spain, Madrid, Spain"
+      ]
+    },
+    {
+      "trip_id": "spain-barcelona-madrid",
+      "destination": "BCN \u2192 MAD",
+      "depart_date": "2027-07-07",
+      "return_date": "2027-07-17",
+      "nights": 10,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: tickets, AVE and Segovia trains, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3150.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for Barcelona, Spain, Madrid, Spain"
+      ]
+    }
+  ]
+}
