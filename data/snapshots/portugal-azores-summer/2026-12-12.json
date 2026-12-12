@@ -1,0 +1,110 @@
+{
+  "trip_id": "portugal-azores-summer",
+  "captured_at": "2026-12-12T06:53:59.431780+00:00",
+  "queries_made": 7,
+  "errors": [],
+  "quotes": [
+    {
+      "trip_id": "portugal-azores-summer",
+      "destination": "OPO \u2192 LIS \u2192 FAO \u2192 LAH",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-15",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "OPO",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-15",
+        "total_price": 7797.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "depart": "2027-06-04T12:45",
+            "arrive": "2027-06-04T16:26",
+            "minutes": 161,
+            "airline": "Air Canada",
+            "flight": "AC 1564",
+            "plane": "Airbus A220-300 Passenger"
+          },
+          {
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "to": "OPO",
+            "to_name": "Francisco S\u00e1 Carneiro Airport",
+            "depart": "2027-06-04T20:45",
+            "arrive": "2027-06-05T08:25",
+            "minutes": 400,
+            "airline": "Air Canada",
+            "flight": "AC 928",
+            "plane": "Airbus A321neo"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: port cellar, trains, Sintra, Algarve car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 7797.0,
+      "lodging_cost": 0.0,
+      "total_cost": 10947.0,
+      "is_complete": false,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)",
+        "no lodging price yet for Porto, Portugal"
+      ]
+    },
+    {
+      "trip_id": "portugal-azores-summer",
+      "destination": "OPO \u2192 LIS \u2192 FAO \u2192 LAH",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-01",
+      "nights": 10,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: port cellar, trains, Sintra, Algarve car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3150.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for Porto, Portugal, Lisbon, Portugal, Lagos, Portugal, Lisbon airport hotel"
+      ]
+    },
+    {
+      "trip_id": "portugal-azores-summer",
+      "destination": "OPO \u2192 LIS \u2192 FAO \u2192 LAH",
+      "depart_date": "2027-07-07",
+      "return_date": "2027-07-17",
+      "nights": 10,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3150.0,
+      "ground_notes": "Plan's fixed costs: port cellar, trains, Sintra, Algarve car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3150.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for Porto, Portugal, Lisbon, Portugal, Lagos, Portugal, Lisbon airport hotel"
+      ]
+    }
+  ]
+}

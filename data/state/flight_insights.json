@@ -1,9 +1,9 @@
 {
   "austria-bavaria-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8009.0,
+    "lowest": 8190.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -37,10 +37,10 @@
     "typical_low": null
   },
   "belgium-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8001.0,
+    "lowest": 8181.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -57,11 +57,11 @@
       {
         "airline": "Air Canada",
         "arrive": "2027-06-05T07:10",
-        "depart": "2027-06-04T18:05",
+        "depart": "2027-06-04T18:20",
         "flight": "AC 832",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 425,
+        "minutes": 410,
         "plane": "Boeing 777",
         "to": "BRU",
         "to_name": "Brussels Airport"
@@ -74,10 +74,10 @@
     "typical_low": null
   },
   "florence-tuscany-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7853.0,
+    "lowest": 8830.0,
     "outbound": [
       {
         "airline": "Lufthansa",
@@ -111,10 +111,10 @@
     "typical_low": null
   },
   "greece-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7741.0,
+    "lowest": 7922.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -148,32 +148,32 @@
     "typical_low": null
   },
   "london-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7808.0,
+    "lowest": 8182.0,
     "outbound": [
       {
-        "airline": "Air Canada",
-        "arrive": "2027-06-04T16:26",
-        "depart": "2027-06-04T12:45",
-        "flight": "AC 1564",
+        "airline": "American",
+        "arrive": "2027-06-04T21:45",
+        "depart": "2027-06-04T20:14",
+        "flight": "AA 4259",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 161,
-        "plane": "Airbus A220-300 Passenger",
-        "to": "YUL",
-        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+        "minutes": 91,
+        "plane": "Embraer 170",
+        "to": "ORD",
+        "to_name": "Chicago O'Hare International Airport"
       },
       {
-        "airline": "Air Canada",
-        "arrive": "2027-06-05T06:30",
-        "depart": "2027-06-04T18:40",
-        "flight": "AC 864",
-        "from": "YUL",
-        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 410,
-        "plane": "Airbus A330",
+        "airline": "American",
+        "arrive": "2027-06-05T12:50",
+        "depart": "2027-06-04T23:00",
+        "flight": "AA 98",
+        "from": "ORD",
+        "from_name": "Chicago O'Hare International Airport",
+        "minutes": 470,
+        "plane": "Boeing 787",
         "to": "LHR",
         "to_name": "Heathrow Airport"
       }
@@ -185,10 +185,10 @@
     "typical_low": null
   },
   "milan-lake-como-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8106.0,
+    "lowest": 8286.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -204,12 +204,12 @@
       },
       {
         "airline": "Air Canada",
-        "arrive": "2027-06-05T10:20",
-        "depart": "2027-06-04T20:50",
+        "arrive": "2027-06-05T10:10",
+        "depart": "2027-06-04T20:30",
         "flight": "AC 894",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 450,
+        "minutes": 460,
         "plane": "Airbus A330",
         "to": "MXP",
         "to_name": "Milano Malpensa Airport"
@@ -222,10 +222,10 @@
     "typical_low": null
   },
   "nice-riviera": {
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8502.0,
+    "lowest": 8676.0,
     "outbound": [
       {
         "airline": "American",
@@ -259,10 +259,10 @@
     "typical_low": null
   },
   "paris-versailles": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7180.0,
+    "lowest": 7338.0,
     "outbound": [
       {
         "airline": "Icelandair",
@@ -296,10 +296,10 @@
     "typical_low": null
   },
   "portugal-azores-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7616.0,
+    "lowest": 7797.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -315,8 +315,8 @@
       },
       {
         "airline": "Air Canada",
-        "arrive": "2027-06-05T08:30",
-        "depart": "2027-06-04T20:50",
+        "arrive": "2027-06-05T08:25",
+        "depart": "2027-06-04T20:45",
         "flight": "AC 928",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
@@ -333,10 +333,10 @@
     "typical_low": null
   },
   "rome-summer": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8169.0,
+    "lowest": 8349.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -353,11 +353,11 @@
       {
         "airline": "Air Canada",
         "arrive": "2027-06-05T09:15",
-        "depart": "2027-06-04T19:10",
+        "depart": "2027-06-04T19:25",
         "flight": "AC 892",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 485,
+        "minutes": 470,
         "plane": "Boeing 777",
         "to": "FCO",
         "to_name": "Leonardo da Vinci International Airport"
@@ -370,10 +370,10 @@
     "typical_low": null
   },
   "spain-barcelona-madrid": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-12",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7701.0,
+    "lowest": 7881.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -390,11 +390,11 @@
       {
         "airline": "Air Canada",
         "arrive": "2027-06-05T08:00",
-        "depart": "2027-06-04T18:35",
+        "depart": "2027-06-04T18:25",
         "flight": "AC 822",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 445,
+        "minutes": 455,
         "plane": "Airbus A330",
         "to": "BCN",
         "to_name": "Josep Tarradellas Barcelona-El Prat Airport"

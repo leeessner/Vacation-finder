@@ -1,0 +1,209 @@
+{
+  "trip_id": "paris-versailles",
+  "captured_at": "2026-12-12T06:53:16.655934+00:00",
+  "queries_made": 6,
+  "errors": [],
+  "quotes": [
+    {
+      "trip_id": "paris-versailles",
+      "destination": "CDG \u2192 SXB \u2192 RSY",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-14",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "CDG",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-14",
+        "total_price": 8820.0,
+        "currency": "USD",
+        "carriers": [
+          "American"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20CDG%20from%20STL%20on%202027-06-04%20through%202027-06-14",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "CLT",
+            "to_name": "Charlotte Douglas International Airport",
+            "depart": "2027-06-04T12:42",
+            "arrive": "2027-06-04T15:37",
+            "minutes": 115,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A319"
+          },
+          {
+            "from": "CLT",
+            "from_name": "Charlotte Douglas International Airport",
+            "to": "CDG",
+            "to_name": "A\u00e9roport de Paris-Charles de Gaulle",
+            "depart": "2027-06-04T17:25",
+            "arrive": "2027-06-05T07:45",
+            "minutes": 500,
+            "airline": "",
+            "flight": "",
+            "plane": "Boeing 777"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "CDG \u2192 SXB \u2192 RSY",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-14",
+        "property_name": "Tr\u00e8s beau T3 proche RER Port Royal 6 pers (6n) + Le Faubourg - Apt 3\u00e9toiles, Centre Ville, Calme, Spacieux (2n) + Hampton by Hilton Paris Charles de Gaulle Airport (1n)",
+        "total_price": 2493.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 9,
+        "rating": 4.120589,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 4250.0,
+      "ground_notes": "Plan's fixed costs: tickets, Disneyland day, TGV, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8820.0,
+      "lodging_cost": 2493.0,
+      "total_cost": 15563.0,
+      "is_complete": true,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)"
+      ]
+    },
+    {
+      "trip_id": "paris-versailles",
+      "destination": "CDG \u2192 SXB \u2192 RSY",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-06-30",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "CDG",
+        "depart_date": "2027-06-20",
+        "return_date": "2027-06-30",
+        "total_price": 7911.0,
+        "currency": "USD",
+        "carriers": [
+          "British Airways"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20CDG%20from%20STL%20on%202027-06-20%20through%202027-06-30",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "LHR",
+            "to_name": "Heathrow Airport",
+            "depart": "2027-06-20T21:40",
+            "arrive": "2027-06-21T11:40",
+            "minutes": 480,
+            "airline": "",
+            "flight": "",
+            "plane": "Boeing 787"
+          },
+          {
+            "from": "LHR",
+            "from_name": "Heathrow Airport",
+            "to": "CDG",
+            "to_name": "A\u00e9roport de Paris-Charles de Gaulle",
+            "depart": "2027-06-21T15:05",
+            "arrive": "2027-06-21T17:30",
+            "minutes": 85,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A320"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 4250.0,
+      "ground_notes": "Plan's fixed costs: tickets, Disneyland day, TGV, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 7911.0,
+      "lodging_cost": 0.0,
+      "total_cost": 12161.0,
+      "is_complete": false,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "no lodging price yet for Paris, France, Strasbourg, France, Paris-CDG airport hotel"
+      ]
+    },
+    {
+      "trip_id": "paris-versailles",
+      "destination": "CDG \u2192 SXB \u2192 RSY",
+      "depart_date": "2027-07-08",
+      "return_date": "2027-07-17",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "CDG",
+        "depart_date": "2027-07-07",
+        "return_date": "2027-07-17",
+        "total_price": 8172.0,
+        "currency": "USD",
+        "carriers": [
+          "Air Canada"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20CDG%20from%20STL%20on%202027-07-07%20through%202027-07-17",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "depart": "2027-07-07T13:25",
+            "arrive": "2027-07-07T16:57",
+            "minutes": 152,
+            "airline": "",
+            "flight": "",
+            "plane": "Canadair RJ 900"
+          },
+          {
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "to": "CDG",
+            "to_name": "A\u00e9roport de Paris-Charles de Gaulle",
+            "depart": "2027-07-07T21:35",
+            "arrive": "2027-07-08T10:20",
+            "minutes": 405,
+            "airline": "",
+            "flight": "",
+            "plane": "Boeing 777"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 4250.0,
+      "ground_notes": "Plan's fixed costs: tickets, Disneyland day, TGV, transit, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8172.0,
+      "lodging_cost": 0.0,
+      "total_cost": 12422.0,
+      "is_complete": false,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "no lodging price yet for Paris, France, Strasbourg, France, Paris-CDG airport hotel"
+      ]
+    }
+  ]
+}
