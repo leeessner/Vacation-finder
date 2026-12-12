@@ -104,6 +104,15 @@ the airport hotel. If the day feels too full, skip Colmar.
 
 ## Optional
 
+- **Villages Nature Paris, a potential base for Disneyland.** A Center
+  Parcs village about 10 minutes' drive from Disneyland Paris, at roughly
+  **€150 a night** for a self-catering cottage (*check* one that sleeps
+  six). It has the Aqualagon water park, with a heated outdoor lagoon.
+  Spending 2 nights there (Days 4–5 or 5–6) would make the Disneyland
+  rope drop a short drive instead of the RER, and add a water-park
+  afternoon, for less than the Paris apartment. There's no shuttle, so it
+  needs a car or the local bus. Details are in `resorts.md`. It isn't
+  tracked yet; say the word and it becomes a stop in the tracker.
 - **Musée Rodin.** It's the profile's "great sculpture" stop: *The Thinker*
   and *The Gates of Hell* stand in a garden where the kids can roam while the
   parents look. It fits a free afternoon, such as Day 5's rest time.
