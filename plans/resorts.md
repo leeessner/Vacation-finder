@@ -28,7 +28,7 @@ confirmed for summer 2027.
 | **Dachsteinkönig**, Gosau (AT) | Munich or Salzburg | All-inclusive, childcare from babies up; the Hallstatt salt mine with slides, lakes, Hohensalzburg. **Fully planned in `munich-bavaria-resort.md`** |
 | **Moar Gut**, Grossarl (AT) | Munich or Salzburg | Hohenwerfen Castle with its falconry show and the Liechtenstein gorge are both close; a real farm |
 | **Das Mühlwald** or **SAN SONNEA**, near Brixen (IT) | Venice or Verona, or Munich over the Brenner | Dolomites meadows by gondola, Brixen old town, the Ötzi iceman, castles, and Italian food |
-| **Villages Nature Paris** (FR) | Paris | About €150 a night, a heated water park, and Disneyland 10 minutes away. A potential base for the Paris trip's Disneyland day |
+| **Villages Nature Paris** (FR) | Paris | About €150 a night, a heated water park, and Disneyland 10 minutes away. **Now in `paris-alsace.md`** as the Disneyland base |
 | **Fattoria di Maiano**, Fiesole (IT) | Florence | It's a farm stay, not a resort, but it does the same job. **Fully planned in `florence-tuscany.md`** |
 
 ---
@@ -238,8 +238,9 @@ Disneyland Paris.**
 - **Getting there:** about 35 minutes from Paris-CDG. There's no shuttle to
   Disney or the train, so plan on a rental car or the local bus (about €2 a
   person each way).
-- **Pairs with:** Paris, as 2–3 nights around the Disneyland day, either at
-  the start (straight from CDG) or in place of the last Paris nights.
+- **Pairs with:** Paris. **Now part of `paris-alsace.md`:** 2 nights (Days
+  5–6) between Paris and Strasbourg, with the TGV to Strasbourg from the
+  Disneyland station.
 - **Fit:** ★★ It isn't the alpine "whole nature experience" the others are,
   but it's cheap, a pool the kids will love, and it puts Disneyland on the
   doorstep. The water park is closed for maintenance 11–15 January 2027,

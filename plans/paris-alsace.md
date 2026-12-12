@@ -1,9 +1,11 @@
 # Paris, Versailles & Alsace — draft plan (summer 2027)
 
-**Shape:** 9 nights. Six in Paris, covering the family's own list: the
-Louvre, the Orsay, Montmartre, the Eiffel Tower, a park, Versailles and one
-Disneyland day. Then two in **Strasbourg**, 1¾ hours east by TGV, with Colmar
-and a mountain-top castle as day trips. The last night is at a hotel by
+**Shape:** 9 nights. Four in Paris, covering the family's own list: the
+Louvre, the Orsay, Montmartre, the Eiffel Tower, a park and Versailles. Then
+two at **Villages Nature Paris**, a Center Parcs village 10 minutes from
+Disneyland, for the Disneyland day and a heated water park. Then two in
+**Strasbourg**, 2 hours east by direct TGV from the Disneyland station, with
+Colmar and a mountain-top castle as day trips. The last night is at a hotel by
 **Paris-CDG**, so the flight home doesn't start with a 6 a.m. train. It's
 trains the whole way, with no car.
 
@@ -19,9 +21,10 @@ confirmed is marked *check*. Euros are converted at about **$1.15 per €1**.
 
 | | Where | Nights | Getting around |
 |---|---|---|---|
-| Base 1 | A 2–3-bedroom apartment near the **Luxembourg Gardens** (6th arr.) | 6 | Métro and RER. **Under 4s ride free; ages 4–9 pay half** |
-| Base 2 | An apartment or 2-room hotel in **Strasbourg's old town** (Grande Île) | 2 | On foot and tram; regional trains to Sélestat and Colmar |
-| Base 3 | A hotel at **Paris-CDG** (Roissy), 2 rooms | 1 | The hotel shuttle to the terminal |
+| Base 1 | A 2–3-bedroom apartment near the **Luxembourg Gardens** (6th arr.) | 4 | Métro and RER. **Under 4s ride free; ages 4–9 pay half** |
+| Base 2 | A cottage at **Villages Nature Paris** (Center Parcs), about €150 a night; *check* one that sleeps six | 2 | Taxi or the local bus (no shuttle); 10 minutes to Disneyland and the TGV station |
+| Base 3 | An apartment or 2-room hotel in **Strasbourg's old town** (Grande Île) | 2 | On foot and tram; regional trains to Sélestat and Colmar |
+| Base 4 | A hotel at **Paris-CDG** (Roissy), 2 rooms | 1 | The hotel shuttle to the terminal |
 
 Why the Luxembourg Gardens, rather than the tracker's current center at the
 Hôtel de Ville: the gardens are Paris's best park for children, with a big
@@ -33,9 +36,8 @@ Fly into **Paris-CDG**. Fly home from CDG: the evening before, a direct TGV
 runs from Strasbourg to the airport station, and the airport hotel is a
 shuttle ride from the terminal.
 
-The order of Days 5 and 6 avoids the Orsay's closed day (Monday) for the
-dates being tracked now. If the tracked dates move, the trip page flags any
-visit that lands on a closed day.
+The trip page flags any visit that lands on a closed day (the Louvre on
+Tuesdays, Versailles and the Orsay on Mondays) for the dates being tracked.
 
 ## Day by day
 
@@ -45,19 +47,22 @@ visit that lands on a closed day.
 push around the Grand Bassin, then go to the playground. An easy first
 afternoon.
 
-**Day 2 — The Louvre, first thing.** Take the 9:00 slot and plan about 2½
-hours. Raphael's *Belle Jardinière* and *Baldassare Castiglione*; Leonardo's
-*Mona Lisa*, *Virgin of the Rocks* and *Virgin and Child with St Anne*;
-Michelangelo's two *Slaves*; the *Winged Victory*; Caravaggio, Poussin's
-great room, and Rembrandt. Picnic in the **Tuileries**, which has trampolines
-for the kids.
+**Day 2 — The Louvre, first thing; Montmartre in the evening.** Take the
+9:00 slot and plan about 2½ hours. Raphael's *Belle Jardinière* and
+*Baldassare Castiglione*; Leonardo's *Mona Lisa*, *Virgin of the Rocks* and
+*Virgin and Child with St Anne*; Michelangelo's two *Slaves*; the *Winged
+Victory*; Caravaggio, Poussin's great room, and Rembrandt. Picnic in the
+**Tuileries**, which has trampolines for the kids. Rest in the afternoon. In
+the evening, ride the **funicular** up to Sacré-Cœur, watch the painters in
+Place du Tertre, and have dinner in the village lanes. Then sit on the
+Sacré-Cœur steps as the city lights come on; the Eiffel Tower sparkles for
+five minutes on the hour after dark.
 
 **Day 3 — Sainte-Chapelle, Notre-Dame, the Eiffel Tower.** Go early to
 **Sainte-Chapelle**, a room made of stained glass. Then **Notre-Dame**, which
 reopened in December 2024 and is free to enter. In the afternoon, take the
 **lift to the Eiffel Tower's summit**; book the slot ahead. Afterwards, the
-Champ de Mars has playgrounds and lawns. If you can stay out, the tower
-sparkles for five minutes on the hour after dark.
+Champ de Mars has playgrounds and lawns.
 
 **Day 4 — Versailles.** Take the RER C, about 40 minutes. Tour the palace
 early. Under-18s are free but need a timed slot. Then get out into the park:
@@ -65,19 +70,25 @@ rent **bikes or a rowing boat** on the Grand Canal, or take the little train
 to the Trianons and **Marie Antoinette's Hamlet**, a storybook farm village.
 On summer weekends the fountains run to music.
 
-**Day 5 — Disneyland Paris.** The one special day, as the profile allows.
-It's 40 minutes on the RER A. Rope-drop at opening, and plan around the
-3-year-old's nap.
+**Day 5 — The Orsay, then Villages Nature.** Check out, leave the bags with
+the apartment (or a luggage locker), and start at the **Orsay** at opening.
+Impressionism is "nice, not essential" in the profile, but the sculpture hall
+(Carpeaux, Rodin) and the giant station clock work for everyone. Keep it to
+about 1½ hours. After lunch, collect the bags and take the **RER A** to
+Val d'Europe (about 40 minutes), then a taxi for 10 minutes to **Villages
+Nature Paris**. Cottages are ready from 4:00. Spend the late afternoon in the
+**Aqualagon** water park, whose outdoor lagoon is heated to about 30 °C.
+Pick up groceries on the way: the cottages have kitchens.
 
-**Day 6 — The Orsay in the morning, Montmartre in the evening.** Start at the
-**Orsay** at opening. Impressionism is "nice, not essential" in the profile,
-but the sculpture hall (Carpeaux, Rodin) and the giant station clock work for
-everyone. Keep it to about 1½ hours. Rest in the afternoon. In the evening,
-ride the **funicular** up to Sacré-Cœur, watch the painters in Place du
-Tertre, and have dinner in the village lanes. Then sit on the Sacré-Cœur
-steps as the city lights come on.
+**Day 6 — Disneyland Paris.** The one special day, as the profile allows.
+It's 10 minutes by taxi or the local bus, so rope drop is easy. Plan around
+the 3-year-old's nap. If legs give out early, the farm and the lake are
+back at the village.
 
-**Day 7 — TGV to Strasbourg** (1¾ h). In the afternoon, go to **Petite
+**Day 7 — TGV to Strasbourg.** Check out by 10:00 and take a taxi to
+**Marne-la-Vallée–Chessy** station, by the Disneyland gates. A direct TGV
+runs to Strasbourg in about 2 hours (only a few a day; *check* the times and
+book when sales open). In the afternoon, go to **Petite
 France**, the half-timbered, canal-side old quarter. Then climb the
 **Barrage Vauban**, a 17th-century covered bridge with a free roof terrace
 over the canals.
@@ -104,18 +115,9 @@ the airport hotel. If the day feels too full, skip Colmar.
 
 ## Optional
 
-- **Villages Nature Paris, a potential base for Disneyland.** A Center
-  Parcs village about 10 minutes' drive from Disneyland Paris, at roughly
-  **€150 a night** for a self-catering cottage (*check* one that sleeps
-  six). It has the Aqualagon water park, with a heated outdoor lagoon.
-  Spending 2 nights there (Days 4–5 or 5–6) would make the Disneyland
-  rope drop a short drive instead of the RER, and add a water-park
-  afternoon, for less than the Paris apartment. There's no shuttle, so it
-  needs a car or the local bus. Details are in `resorts.md`. It isn't
-  tracked yet; say the word and it becomes a stop in the tracker.
 - **Musée Rodin.** It's the profile's "great sculpture" stop: *The Thinker*
   and *The Gates of Hell* stand in a garden where the kids can roam while the
-  parents look. It fits a free afternoon, such as Day 5's rest time.
+  parents look. It fits Day 2's or Day 3's rest time.
 
 ## Food — and protein for the vegetarian parent
 
@@ -143,14 +145,15 @@ the city. Paris has good craft-beer bars for the parents.
 | Versailles day | 145 | Passport €35 adult in high season, under-18s free; RER C; bikes or the little train |
 | Orsay | 32 | ~€16 adult. Under-18s free (*check*) |
 | Eiffel Tower summit by lift | 101 | €36.70 adult, €9.20 ages 4–11, under 4 free |
-| Paris Métro, RER and airport, 6 days | 180 | €2.55 per ride; half fare ages 4–9 |
+| Paris Métro, RER and airport, 4 days | 130 | €2.55 per ride; half fare ages 4–9 |
+| Taxis around Villages Nature | 150 | Val d'Europe, Disneyland and the TGV station, about 10 minutes each. *Check* van taxis for six |
 | Luxembourg sailboats, puppet show | 50 | |
-| TGV Paris → Strasbourg → CDG | 450 | Advance fares. *Check* SNCF's family fares |
+| TGV Marne-la-Vallée → Strasbourg → CDG | 450 | Advance fares. *Check* SNCF's family fares |
 | Strasbourg clock, Haut-Koenigsbourg, trains, shuttle | 140 | Castle €12 adult, €8 child, under 6 free |
 | Colmar boat, Unterlinden | 70 | Boat ~€9 pp; museum free under 12 |
 | Food, 9 days | 1,700 | ~€190/day |
-| Disneyland Paris, one day | 700 | Dated tickets for six, plus the RER. *Check* the price for your date |
-| **Total fixed** | **~€3,700 ≈ $4,250** | Before flights and lodging, which the tracker prices daily |
+| Disneyland Paris, one day | 700 | Dated tickets for six. *Check* the price for your date |
+| **Total fixed** | **~€3,800 ≈ $4,350** | Before flights and lodging, which the tracker prices daily |
 | *Option: Musée Rodin* | *30* | *€15 adult online. Under-18s free (check)* |
 
 ## When to book
@@ -159,6 +162,7 @@ the city. Paris has good craft-beer bars for the parents.
 |---|---|
 | Flights | The tracker watches them. The best window is **Dec 2026–Feb 2027** |
 | Paris apartment | Early 2027 (refundable). The tracker prices it |
+| Villages Nature cottage | Early 2027, direct with Center Parcs or through Disneyland Paris (packages can include park tickets). The tracker prices it |
 | Strasbourg lodging | Early 2027 |
 | Louvre, Versailles, Eiffel Tower, Sainte-Chapelle, Disneyland | **As soon as each opens sales for your dates.** Summer morning slots go first; the Eiffel summit sells out |
 | TGV | When sales open (several months ahead). Early fares are far cheaper |
@@ -176,10 +180,12 @@ the city. Paris has good craft-beer bars for the parents.
 
 ## Tracker settings (applied)
 
-- **"Paris & Versailles"**: lodging for **6 nights**, center **Luxembourg
+- **"Paris & Versailles"**: lodging for **4 nights**, center **Luxembourg
   Gardens** (48.8462, 2.3372), within 2 mi, a rental with 2+ bedrooms or 2
   hotel rooms. Rename it "Paris & Alsace".
-- Add **Strasbourg** as a second stop: 2 nights, center the cathedral
+- Then **2 nights at Villages Nature Paris** (Center Parcs, 1 mi around
+  the village, one unit for all six). Added December 2026.
+- Add **Strasbourg** as the next stop: 2 nights, center the cathedral
   (48.5819, 7.7510), within 1 mi. Then **1 night at a Paris-CDG hotel**
   (2 rooms, 3-star or better, within 3 mi of the airport).
 - Fixed costs: the table above, as `flat_cost` (replacing the current €340).

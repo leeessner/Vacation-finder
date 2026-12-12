@@ -272,14 +272,24 @@ trips:
   - id: paris-versailles
     name: "Paris & Alsace"
     plan: plans/paris-alsace.md
-    why: "Paris and Versailles by Métro and RER, then Strasbourg by TGV; no car all trip"
+    why: "Paris and Versailles by Métro and RER, two nights at Villages Nature for Disneyland, then Strasbourg by TGV; no car all trip"
     active: true
     stops:
       - code: CDG
         label: "Paris, France"
-        nights: 6
+        nights: 4
         center: [48.8462, 2.3372]   # Luxembourg Gardens
         within_miles: 2
+      - code: VNP                   # an id only: Villages Nature Paris, by Disneyland
+        label: "Villages Nature Paris"
+        nights: 2
+        # A Center Parcs village 10 minutes from Disneyland (about EUR 150 a
+        # night, the family's figure). A 1-mile circle leaves only the village;
+        # one unit for all six, so rooms: 1.
+        hotel_query: "Villages Nature Paris, Bailly-Romainvilliers, France"
+        center: [48.8322, 2.8272]
+        within_miles: 1
+        lodging: {kind: hotel, rooms: 1, min_rating: 3.5}
       - code: SXB
         label: "Strasbourg, France"
         nights: 2
@@ -315,8 +325,8 @@ trips:
       min_rating: 4.0
       max_per_night: 650
     ground:
-      flat_cost: 4250
-      notes: "Plan's fixed costs: tickets, Disneyland day, TGV, transit, food"
+      flat_cost: 4350
+      notes: "Plan's fixed costs: tickets, Disneyland day, TGV, transit and taxis, food"
     alerts:
       drop_pct_vs_median: 10
       percentile_below: 20
