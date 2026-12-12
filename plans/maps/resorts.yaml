@@ -13,3 +13,4 @@ places:
   - {name: Märchenhotel Braunwald, kind: stay, days: [], at: [46.9420, 8.9960], area: Switzerland}
   - {name: "Oberjoch Familux (closed until Dec 2027)", kind: option, days: [], at: [47.5170, 10.4100], area: Germany}
   - {name: ULRICHSHOF (Rimbach), kind: stay, days: [], at: [49.2340, 12.8820], area: Germany}
+  - {name: "Villages Nature Paris (near Disneyland)", kind: stay, days: [], at: [48.8370, 2.8170], area: France}

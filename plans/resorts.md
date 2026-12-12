@@ -28,6 +28,7 @@ confirmed for summer 2027.
 | **Dachsteinkönig**, Gosau (AT) | Munich or Salzburg | All-inclusive, childcare from babies up; the Hallstatt salt mine with slides, lakes, Hohensalzburg. **Fully planned in `munich-bavaria-resort.md`** |
 | **Moar Gut**, Grossarl (AT) | Munich or Salzburg | Hohenwerfen Castle with its falconry show and the Liechtenstein gorge are both close; a real farm |
 | **Das Mühlwald** or **SAN SONNEA**, near Brixen (IT) | Venice or Verona, or Munich over the Brenner | Dolomites meadows by gondola, Brixen old town, the Ötzi iceman, castles, and Italian food |
+| **Villages Nature Paris** (FR) | Paris | About €150 a night, a heated water park, and Disneyland 10 minutes away. A potential base for the Paris trip's Disneyland day |
 | **Fattoria di Maiano**, Fiesole (IT) | Florence | It's a farm stay, not a resort, but it does the same job. **Fully planned in `florence-tuscany.md`** |
 
 ---
@@ -220,6 +221,29 @@ adults and two children (July 2026).**
 **Out for summer 2027. It's being rebuilt and reopens in December 2027.**
 It would otherwise have paired perfectly with Neuschwanstein (30 min away).
 Revisit for 2028.
+
+## France
+
+### Villages Nature Paris (Center Parcs) — next to Disneyland Paris
+**Self-catering cottages and apartments. About €150 a night (the family's
+figure; *check* a unit that sleeps six). About 9–15 minutes' drive from
+Disneyland Paris.**
+- **At the resort:** the **Aqualagon** water park, with an outdoor lagoon
+  heated to about 30 °C all year, plus a farm, gardens and a lakeside
+  promenade.
+- **Outing 1, Disneyland Paris:** guests park free at the Disney car park,
+  so rope drop is a short drive. It takes over the Paris plan's Day 5.
+- **Outing 2, Paris:** about 40 minutes into the city by car, or the bus to
+  Val d'Europe and the RER A.
+- **Getting there:** about 35 minutes from Paris-CDG. There's no shuttle to
+  Disney or the train, so plan on a rental car or the local bus (about €2 a
+  person each way).
+- **Pairs with:** Paris, as 2–3 nights around the Disneyland day, either at
+  the start (straight from CDG) or in place of the last Paris nights.
+- **Fit:** ★★ It isn't the alpine "whole nature experience" the others are,
+  but it's cheap, a pool the kids will love, and it puts Disneyland on the
+  doorstep. The water park is closed for maintenance 11–15 January 2027,
+  which doesn't affect summer.
 
 ---
 
