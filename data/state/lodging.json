@@ -346,27 +346,6 @@
         "total_price": 1232.0
       }
     },
-    "paris-versailles|Paris, France|2027-06-05|2027-06-11": {
-      "checked_on": "2026-12-12",
-      "note": "",
-      "quote": {
-        "board_type": "",
-        "check_in": "2027-06-05",
-        "check_out": "2027-06-11",
-        "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Tr%C3%A8s%20beau%20T3%20proche%20RER%20Port%20Royal%206%20pers%20Paris%2C%20France&checkin=2027-06-05&checkout=2027-06-11",
-        "destination": "Paris, France",
-        "distance_miles": 0.7,
-        "nights": 6,
-        "property_id": "ChoQsaPw4NGg-sLKARoNL2cvMTF2d3RoX3g2YxAC",
-        "property_name": "Tr\u00e8s beau T3 proche RER Port Royal 6 pers",
-        "rating": 4.575,
-        "refundable": null,
-        "source": "google_hotels",
-        "stars": null,
-        "total_price": 1718.0
-      }
-    },
     "paris-versailles|Roissy-en-France, France|2027-06-13|2027-06-14": {
       "checked_on": "2026-12-12",
       "note": "",
