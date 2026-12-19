@@ -1,11 +1,11 @@
 {
   "austria-bavaria-summer": {
     "arrive_at": "MUC",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MUC",
@@ -38,17 +38,17 @@
         "to_name": "Munich International Airport"
       }
     ],
-    "price": 8190.0,
+    "price": 8180.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   },
   "belgium-summer": {
     "arrive_at": "BRU",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "BRU",
@@ -81,17 +81,17 @@
         "to_name": "Brussels Airport"
       }
     ],
-    "price": 8181.0,
+    "price": 8178.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "florence-tuscany-summer": {
     "arrive_at": "FLR",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-13",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "FCO",
@@ -112,29 +112,29 @@
         "to_name": "Frankfurt Airport"
       },
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T12:30",
-        "depart": "2027-06-05T10:50",
-        "flight": "LH 312",
+        "airline": "Air Dolomiti",
+        "arrive": "2027-06-05T13:55",
+        "depart": "2027-06-05T12:15",
+        "flight": "EN 314",
         "from": "FRA",
         "from_name": "Frankfurt Airport",
         "minutes": 100,
-        "plane": "Embraer 190",
+        "plane": "Embraer 195",
         "to": "FLR",
         "to_name": "Amerigo Vespucci Airport"
       }
     ],
-    "price": 8830.0,
+    "price": 8444.0,
     "return_date": "2027-06-13",
     "source": "google_flights_weekly"
   },
   "greece-summer": {
     "arrive_at": "ATH",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "ATH",
@@ -167,17 +167,17 @@
         "to_name": "Athens International Airport \"Eleftherios Venizelos\""
       }
     ],
-    "price": 7922.0,
+    "price": 7919.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   },
   "london-summer": {
     "arrive_at": "LHR",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MAN",
@@ -187,40 +187,40 @@
     "outbound": [
       {
         "airline": "American",
-        "arrive": "2027-06-04T21:45",
-        "depart": "2027-06-04T20:14",
-        "flight": "AA 4259",
+        "arrive": "2027-06-04T21:15",
+        "depart": "2027-06-04T17:46",
+        "flight": "AA 2196",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 91,
-        "plane": "Embraer 170",
-        "to": "ORD",
-        "to_name": "Chicago O'Hare International Airport"
+        "minutes": 149,
+        "plane": "Airbus A319",
+        "to": "PHL",
+        "to_name": "Philadelphia International Airport"
       },
       {
         "airline": "American",
-        "arrive": "2027-06-05T12:50",
-        "depart": "2027-06-04T23:00",
-        "flight": "AA 98",
-        "from": "ORD",
-        "from_name": "Chicago O'Hare International Airport",
-        "minutes": 470,
+        "arrive": "2027-06-05T10:20",
+        "depart": "2027-06-04T22:05",
+        "flight": "AA 728",
+        "from": "PHL",
+        "from_name": "Philadelphia International Airport",
+        "minutes": 435,
         "plane": "Boeing 787",
         "to": "LHR",
         "to_name": "Heathrow Airport"
       }
     ],
-    "price": 8182.0,
+    "price": 8168.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "milan-lake-como-summer": {
     "arrive_at": "MXP",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MXP",
@@ -253,17 +253,17 @@
         "to_name": "Milano Malpensa Airport"
       }
     ],
-    "price": 8286.0,
+    "price": 8284.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "nice-riviera": {
     "arrive_at": "NCE",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "NCE",
@@ -272,41 +272,41 @@
     "origin": "STL",
     "outbound": [
       {
-        "airline": "American",
-        "arrive": "2027-06-04T14:39",
-        "depart": "2027-06-04T11:18",
-        "flight": "AA 1981",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 141,
-        "plane": "Airbus A319",
-        "to": "PHL",
-        "to_name": "Philadelphia International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "American",
-        "arrive": "2027-06-05T08:10",
-        "depart": "2027-06-04T18:15",
-        "flight": "AA 746",
-        "from": "PHL",
-        "from_name": "Philadelphia International Airport",
-        "minutes": 475,
-        "plane": "Boeing 787",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T09:40",
+        "depart": "2027-06-04T20:05",
+        "flight": "AC 814",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 455,
+        "plane": "Airbus A330",
         "to": "NCE",
         "to_name": "Nice C\u00f4te d'Azur Airport"
       }
     ],
-    "price": 8676.0,
+    "price": 8621.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "paris-versailles": {
     "arrive_at": "CDG",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-14",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "CDG",
@@ -339,17 +339,17 @@
         "to_name": "A\u00e9roport de Paris-Charles de Gaulle"
       }
     ],
-    "price": 7338.0,
+    "price": 7344.0,
     "return_date": "2027-06-14",
     "source": "google_flights_weekly"
   },
   "portugal-azores-summer": {
     "arrive_at": "OPO",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "LIS",
@@ -382,17 +382,17 @@
         "to_name": "Francisco S\u00e1 Carneiro Airport"
       }
     ],
-    "price": 7797.0,
+    "price": 7791.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   },
   "rome-summer": {
     "arrive_at": "FCO",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-12",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "FCO",
@@ -425,17 +425,17 @@
         "to_name": "Leonardo da Vinci International Airport"
       }
     ],
-    "price": 8349.0,
+    "price": 8344.0,
     "return_date": "2027-06-12",
     "source": "google_flights_weekly"
   },
   "spain-barcelona-madrid": {
     "arrive_at": "BCN",
-    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 18, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
+    "basis": "Google Flights' lowest price for all 6 travellers for these dates, from the weekly check (one paid search a week) on Dec 19, because the free daily check found no fares for this route. Only flights of 20 hours or less, gate to gate, count for the way out, and ones with every connection under 5 hours come first; the way home is picked when you book.",
     "carriers": [],
     "check_in": "2027-06-05",
     "check_out": "2027-06-15",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-19",
     "currency": "USD",
     "depart_date": "2027-06-04",
     "home_from": "MAD",
@@ -468,7 +468,7 @@
         "to_name": "Josep Tarradellas Barcelona-El Prat Airport"
       }
     ],
-    "price": 7881.0,
+    "price": 7777.0,
     "return_date": "2027-06-15",
     "source": "google_flights_weekly"
   }

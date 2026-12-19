@@ -1,9 +1,9 @@
 {
   "austria-bavaria-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8190.0,
+    "lowest": 8180.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -37,10 +37,10 @@
     "typical_low": null
   },
   "belgium-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8181.0,
+    "lowest": 8178.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -74,10 +74,10 @@
     "typical_low": null
   },
   "florence-tuscany-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8830.0,
+    "lowest": 8444.0,
     "outbound": [
       {
         "airline": "Lufthansa",
@@ -92,14 +92,14 @@
         "to_name": "Frankfurt Airport"
       },
       {
-        "airline": "Lufthansa",
-        "arrive": "2027-06-05T12:30",
-        "depart": "2027-06-05T10:50",
-        "flight": "LH 312",
+        "airline": "Air Dolomiti",
+        "arrive": "2027-06-05T13:55",
+        "depart": "2027-06-05T12:15",
+        "flight": "EN 314",
         "from": "FRA",
         "from_name": "Frankfurt Airport",
         "minutes": 100,
-        "plane": "Embraer 190",
+        "plane": "Embraer 195",
         "to": "FLR",
         "to_name": "Amerigo Vespucci Airport"
       }
@@ -111,10 +111,10 @@
     "typical_low": null
   },
   "greece-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7922.0,
+    "lowest": 7919.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -148,31 +148,31 @@
     "typical_low": null
   },
   "london-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8182.0,
+    "lowest": 8168.0,
     "outbound": [
       {
         "airline": "American",
-        "arrive": "2027-06-04T21:45",
-        "depart": "2027-06-04T20:14",
-        "flight": "AA 4259",
+        "arrive": "2027-06-04T21:15",
+        "depart": "2027-06-04T17:46",
+        "flight": "AA 2196",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 91,
-        "plane": "Embraer 170",
-        "to": "ORD",
-        "to_name": "Chicago O'Hare International Airport"
+        "minutes": 149,
+        "plane": "Airbus A319",
+        "to": "PHL",
+        "to_name": "Philadelphia International Airport"
       },
       {
         "airline": "American",
-        "arrive": "2027-06-05T12:50",
-        "depart": "2027-06-04T23:00",
-        "flight": "AA 98",
-        "from": "ORD",
-        "from_name": "Chicago O'Hare International Airport",
-        "minutes": 470,
+        "arrive": "2027-06-05T10:20",
+        "depart": "2027-06-04T22:05",
+        "flight": "AA 728",
+        "from": "PHL",
+        "from_name": "Philadelphia International Airport",
+        "minutes": 435,
         "plane": "Boeing 787",
         "to": "LHR",
         "to_name": "Heathrow Airport"
@@ -185,10 +185,10 @@
     "typical_low": null
   },
   "milan-lake-como-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8286.0,
+    "lowest": 8284.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -222,32 +222,32 @@
     "typical_low": null
   },
   "nice-riviera": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8676.0,
+    "lowest": 8621.0,
     "outbound": [
       {
-        "airline": "American",
-        "arrive": "2027-06-04T14:39",
-        "depart": "2027-06-04T11:18",
-        "flight": "AA 1981",
+        "airline": "Air Canada",
+        "arrive": "2027-06-04T16:26",
+        "depart": "2027-06-04T12:45",
+        "flight": "AC 1564",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 141,
-        "plane": "Airbus A319",
-        "to": "PHL",
-        "to_name": "Philadelphia International Airport"
+        "minutes": 161,
+        "plane": "Airbus A220-300 Passenger",
+        "to": "YUL",
+        "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
       },
       {
-        "airline": "American",
-        "arrive": "2027-06-05T08:10",
-        "depart": "2027-06-04T18:15",
-        "flight": "AA 746",
-        "from": "PHL",
-        "from_name": "Philadelphia International Airport",
-        "minutes": 475,
-        "plane": "Boeing 787",
+        "airline": "Air Canada",
+        "arrive": "2027-06-05T09:40",
+        "depart": "2027-06-04T20:05",
+        "flight": "AC 814",
+        "from": "YUL",
+        "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+        "minutes": 455,
+        "plane": "Airbus A330",
         "to": "NCE",
         "to_name": "Nice C\u00f4te d'Azur Airport"
       }
@@ -259,10 +259,10 @@
     "typical_low": null
   },
   "paris-versailles": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7338.0,
+    "lowest": 7344.0,
     "outbound": [
       {
         "airline": "Icelandair",
@@ -296,10 +296,10 @@
     "typical_low": null
   },
   "portugal-azores-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7797.0,
+    "lowest": 7791.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -333,10 +333,10 @@
     "typical_low": null
   },
   "rome-summer": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8349.0,
+    "lowest": 8344.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -370,10 +370,10 @@
     "typical_low": null
   },
   "spain-barcelona-madrid": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7881.0,
+    "lowest": 7777.0,
     "outbound": [
       {
         "airline": "Air Canada",
