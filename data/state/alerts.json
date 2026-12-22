@@ -56,12 +56,12 @@
     "last_price": 10328.0
   },
   "rome-summer:cheap_percentile": {
-    "last_fired": "2026-12-10",
-    "last_price": 11524.0
+    "last_fired": "2026-12-22",
+    "last_price": 10341.0
   },
   "rome-summer:price_drop": {
-    "last_fired": "2026-12-16",
-    "last_price": 10328.0
+    "last_fired": "2026-12-22",
+    "last_price": 10341.0
   },
   "smokies-spring-break:all_time_low": {
     "last_fired": "2026-10-29",

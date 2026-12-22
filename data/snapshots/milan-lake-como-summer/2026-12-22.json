@@ -1,0 +1,185 @@
+{
+  "trip_id": "milan-lake-como-summer",
+  "captured_at": "2026-12-22T20:04:59.121772+00:00",
+  "queries_made": 3,
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
+  "quotes": [
+    {
+      "trip_id": "milan-lake-como-summer",
+      "destination": "MXP \u2192 VAR \u2192 MPH",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-14",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "MXP",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-14",
+        "total_price": 8284.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "airline": "Air Canada",
+            "arrive": "2027-06-04T16:26",
+            "depart": "2027-06-04T12:45",
+            "flight": "AC 1564",
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "minutes": 161,
+            "plane": "Airbus A220-300 Passenger",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+          },
+          {
+            "airline": "Air Canada",
+            "arrive": "2027-06-05T10:10",
+            "depart": "2027-06-04T20:30",
+            "flight": "AC 894",
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "minutes": 460,
+            "plane": "Airbus A330",
+            "to": "MXP",
+            "to_name": "Milano Malpensa Airport"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "MXP \u2192 VAR \u2192 MPH",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-14",
+        "property_name": "Easylife - Milano - Curtatone 2 - Porta Romana (4n) + Gardens House (4n) + Foresteria Villa Ormeni Malpensa (1n)",
+        "total_price": 2685.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 9,
+        "rating": 4.0,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 2600.0,
+      "ground_notes": "Plan's fixed costs: Last Supper, museums, trains, ferries, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8284.0,
+      "lodging_cost": 2685.0,
+      "total_cost": 13569.0,
+      "is_complete": true,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)",
+        "hotel price checked 3 day(s) ago",
+        "hotel price checked 3 day(s) ago",
+        "hotel price checked 3 day(s) ago"
+      ]
+    },
+    {
+      "trip_id": "milan-lake-como-summer",
+      "destination": "MXP \u2192 VAR \u2192 MPH",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-06-30",
+      "nights": 9,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "MXP",
+        "depart_date": "2027-06-20",
+        "return_date": "2027-06-30",
+        "total_price": 6342.0,
+        "currency": "USD",
+        "carriers": [
+          "American",
+          "Condor"
+        ],
+        "stops_out": 2,
+        "stops_back": null,
+        "source": "google_flights_scaled_extra_stop",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20MXP%20from%20STL%20on%202027-06-20%20through%202027-06-30",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "BOS",
+            "to_name": "Boston Logan International Airport",
+            "depart": "2027-06-20T09:45",
+            "arrive": "2027-06-20T13:30",
+            "minutes": 165,
+            "airline": "",
+            "flight": "",
+            "plane": "Embraer 175"
+          },
+          {
+            "from": "BOS",
+            "from_name": "Boston Logan International Airport",
+            "to": "FRA",
+            "to_name": "Frankfurt Airport",
+            "depart": "2027-06-20T16:30",
+            "arrive": "2027-06-21T05:45",
+            "minutes": 435,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A330-900neo"
+          },
+          {
+            "from": "FRA",
+            "from_name": "Frankfurt Airport",
+            "to": "MXP",
+            "to_name": "Milano Malpensa Airport",
+            "depart": "2027-06-21T09:40",
+            "arrive": "2027-06-21T11:00",
+            "minutes": 80,
+            "airline": "",
+            "flight": "",
+            "plane": "Embraer 190"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 2600.0,
+      "ground_notes": "Plan's fixed costs: Last Supper, museums, trains, ferries, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 6342.0,
+      "lodging_cost": 0.0,
+      "total_cost": 8942.0,
+      "is_complete": false,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "airfare allows one more stop than your limit \u2014 none was found within it",
+        "no lodging price yet for Milan, Italy, Varenna, Italy, Milan Malpensa airport hotel"
+      ]
+    },
+    {
+      "trip_id": "milan-lake-como-summer",
+      "destination": "MXP \u2192 VAR \u2192 MPH",
+      "depart_date": "2027-07-08",
+      "return_date": "2027-07-17",
+      "nights": 9,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 2600.0,
+      "ground_notes": "Plan's fixed costs: Last Supper, museums, trains, ferries, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 2600.0,
+      "is_complete": false,
+      "notes": [
+        "no lodging price yet for Milan, Italy, Varenna, Italy, Milan Malpensa airport hotel"
+      ]
+    }
+  ]
+}
