@@ -249,3 +249,45 @@ def test_check_day_must_be_a_weekday(tmp_path):
                                     "  home_airports: [STL]\n  weekly_check_day: Caturday\n"))
     assert load(tmp_path, YAML.replace("  home_airports: [STL]\n",
                 "  home_airports: [STL]\n  weekly_check_day: saturday\n")).settings.weekly_check_day == "Sat"
+
+
+def test_an_airline_only_trip_asks_google_for_that_airline_and_redoes_old_checks(tmp_path):
+    from dataclasses import replace
+
+    from vacation_finder.config import FlightPrefs
+    from vacation_finder.insights import FlightInsight, due
+
+    spain = load(tmp_path).trip("spain")
+    wn = replace(spain, flights=replace(spain.flights, airlines=("WN",)))
+    config = Config(settings=SETTINGS, trips=(wn,))
+
+    class Client:
+        def search(self, params, engine="google_hotels"):
+            self.params = params
+            return {"best_flights": [{"price": 3000}]}
+
+    client = Client()
+    found = insights.fetch(client, wn, config, TODAY)
+    assert client.params["include_airlines"] == "WN"
+    assert found.airlines == ("WN",)
+    assert due(config, {"spain": found}, TODAY) == []                       # fresh, same filter
+    old = replace(found, airlines=())
+    assert due(config, {"spain": old}, TODAY) == [wn]                       # checked before the filter
+
+
+def test_a_companion_pass_takes_one_seat_off_but_for_taxes(tmp_path):
+    from dataclasses import replace
+
+    from vacation_finder.models import FlightQuote
+    from vacation_finder.pricing import COMPANION_TAXES, _with_companion
+
+    spain = load(tmp_path).trip("spain")
+    trip = replace(spain, party=make_trip().party,
+                   flights=replace(spain.flights, companion_pass=True))
+    seats = trip.party.adult_equivalents + trip.party.child_seats
+    quote = FlightQuote(origin="STL", destination="SAN", depart_date=date(2027, 3, 12),
+                        return_date=date(2027, 3, 18), total_price=600.0 * seats, currency="USD")
+    notes = []
+    assert _with_companion(trip, quote, notes).total_price == 600.0 * (seats - 1) + COMPANION_TAXES
+    assert "companion pass" in notes[0]
+    assert _with_companion(spain, quote, []).total_price == quote.total_price   # no pass, no change

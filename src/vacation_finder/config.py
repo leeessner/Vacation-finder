@@ -117,6 +117,12 @@ class FlightPrefs:
     # they leave. With this set, the flight leaves the day before the first
     # night's check-in, so the lodging dates are the nights you're there.
     overnight_outbound: bool = False
+    # Only these airlines (IATA codes, e.g. ("WN",) for Southwest). The weekly
+    # Google Flights check asks for them alone; the free daily sources can't
+    # filter by airline, so a trip with this set is priced weekly only.
+    airlines: tuple[str, ...] = ()
+    # A companion pass: one traveller flies free, paying only the taxes.
+    companion_pass: bool = False
 
 
 # How well the lodging price reflects what you'd actually book.
@@ -466,6 +472,10 @@ def _parse_trip(raw: Any, index: int, settings: Settings) -> Trip:
         exclude_basic_economy=bool(flights_raw.get("exclude_basic_economy", False)),
         return_from=str(flights_raw.get("return_from", "") or "").strip().upper(),
         overnight_outbound=bool(flights_raw.get("overnight_outbound", False)),
+        airlines=tuple(
+            str(a).strip().upper() for a in (flights_raw.get("airlines") or []) if str(a).strip()
+        ),
+        companion_pass=bool(flights_raw.get("companion_pass", False)),
     )
 
     lodging_raw = raw.get("lodging") or {}

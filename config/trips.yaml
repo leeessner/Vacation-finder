@@ -834,6 +834,8 @@ trips:
       enabled: true
       max_stops: 1                # Southwest connects (Denver, Phoenix, Las Vegas); no STL nonstop found
       checked_bags: 2
+      airlines: [WN]              # Southwest only: the family's companion pass
+      companion_pass: true        # one seat free but for taxes
     lodging:
       enabled: true
       coverage: good
@@ -879,6 +881,8 @@ trips:
       enabled: true
       max_stops: 1
       checked_bags: 2
+      airlines: [WN]              # Southwest only: the family's companion pass
+      companion_pass: true        # one seat free but for taxes
       return_from: SAN             # Carlsbad is 35 min from San Diego's airport, 1h30 from Long Beach
     lodging:
       enabled: true
