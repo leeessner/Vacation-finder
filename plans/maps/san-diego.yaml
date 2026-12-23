@@ -1,0 +1,14 @@
+places:
+  - {name: "Rental by Mission Bay (stay)", kind: stay, days: [1, 2, 3, 4, 5, 6], at: [32.7795, -117.2250], area: "San Diego"}
+  - {name: "San Diego airport (SAN)", kind: airport, days: [1, 7], at: [32.7338, -117.1933], area: "San Diego"}
+  - {name: Mission Beach, days: [1], at: [32.7700, -117.2520], area: "San Diego"}
+  - {name: San Diego Zoo, days: [2], at: [32.7353, -117.1490], area: "San Diego"}
+  - {name: Balboa Park, days: [2], at: [32.7313, -117.1460], area: "San Diego"}
+  - {name: "LEGOLAND California", days: [3], at: [33.1264, -117.3115], area: Carlsbad}
+  - {name: "La Jolla Cove (sea lions)", days: [4], at: [32.8504, -117.2713], area: "San Diego"}
+  - {name: Birch Aquarium, days: [4], at: [32.8655, -117.2508], area: "San Diego"}
+  - {name: "Coronado Beach and the Hotel del", days: [5], at: [32.6807, -117.1790], area: "San Diego"}
+  - {name: "Coronado ferry landing", days: [5], at: [32.6995, -117.1690], area: "San Diego"}
+  - {name: Old Town, days: [6], at: [32.7549, -117.1979], area: "San Diego"}
+  - {name: "Belmont Park", days: [6], at: [32.7712, -117.2510], area: "San Diego"}
+  - {name: "Safari Park (option)", kind: option, days: [], at: [33.0977, -116.9951], area: "San Diego"}

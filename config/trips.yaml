@@ -812,6 +812,91 @@ trips:
 # PARKED — not tracked, kept so the reasoning isn't lost
 # ============================================================================
 
+  - id: san-diego-spring-break
+    name: "San Diego & Legoland"
+    plan: plans/san-diego.md
+    why: "Warm in March: the zoo, beaches, tide pools and a Legoland day, from one base by Mission Bay"
+    active: true
+    destinations:
+      - code: SAN
+        label: "San Diego, CA"
+        center: [32.7795, -117.2250]   # Mission Bay: 15 min to the zoo, 35 to Legoland
+        within_miles: 5
+    party:
+      adults: 2
+      children: [8, 7, 5, 3]
+    dates:
+      mode: window
+      earliest: 2027-03-12        # the same spring-break window as the drives
+      latest: 2027-03-19
+      nights: 6
+    flights:
+      enabled: true
+      max_stops: 1                # Southwest connects (Denver, Phoenix, Las Vegas); no STL nonstop found
+      checked_bags: 2
+    lodging:
+      enabled: true
+      coverage: good
+      kind: rental
+      bedrooms: 2
+      min_rating: 4.0
+      max_per_night: 600
+    ground:
+      flat_cost: 3100
+      notes: "Plan's fixed costs: minivan, Legoland, the zoo, parking, food"
+    alerts:
+      drop_pct_vs_median: 10
+      percentile_below: 20
+      all_time_low: true
+      cooldown_days: 4
+    tags: [warm-winter, beach, kid-friendly, no-passport, short-haul]
+
+  - id: socal-spring-break
+    name: "Long Beach, Disneyland & Legoland"
+    plan: plans/socal-long-beach.md
+    why: "Long Beach as the LA base (Disneyland 30 min, the aquarium, Santa Monica), then two nights by Legoland; home from San Diego"
+    active: true
+    stops:
+      - code: LGB
+        label: "Long Beach, CA"
+        nights: 4
+        center: [33.7590, -118.1450]   # Belmont Shore, by the beach
+        within_miles: 4
+      - code: CLD                      # an id only: Carlsbad, by Legoland
+        label: "Carlsbad, CA"
+        nights: 2
+        center: [33.1264, -117.3115]   # LEGOLAND California
+        within_miles: 4
+        lodging: {kind: hotel, rooms: 2, min_stars: 3}
+    party:
+      adults: 2
+      children: [8, 7, 5, 3]
+    dates:
+      mode: window
+      earliest: 2027-03-12
+      latest: 2027-03-19
+    flights:
+      enabled: true
+      max_stops: 1
+      checked_bags: 2
+      return_from: SAN             # Carlsbad is 35 min from San Diego's airport, 1h30 from Long Beach
+    lodging:
+      enabled: true
+      coverage: good
+      kind: rental
+      bedrooms: 2
+      min_rating: 4.0
+      max_per_night: 600
+    ground:
+      flat_cost: 4350
+      notes: "Plan's fixed costs: minivan (one-way drop-off), Disneyland day, Legoland, the aquarium, parking, food"
+    alerts:
+      drop_pct_vs_median: 10
+      percentile_below: 20
+      all_time_low: true
+      cooldown_days: 4
+    tags: [warm-winter, beach, city, kid-friendly, no-passport, short-haul]
+
   - id: arizona-spring-training
     name: "Arizona — Cactus League"
     why: "Spring training was the whole point; parked until a full 2027 schedule is confirmed"
