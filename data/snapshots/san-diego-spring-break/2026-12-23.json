@@ -1,8 +1,10 @@
 {
   "trip_id": "san-diego-spring-break",
-  "captured_at": "2026-12-23T04:06:44.789039+00:00",
+  "captured_at": "2026-12-23T19:44:56.896616+00:00",
   "queries_made": 0,
-  "errors": [],
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
   "quotes": [
     {
       "trip_id": "san-diego-spring-break",
@@ -25,28 +27,28 @@
         "deep_link": "",
         "outbound": [
           {
+            "airline": "Southwest",
+            "arrive": "2027-03-12T18:55",
+            "depart": "2027-03-12T17:50",
+            "flight": "WN 133",
             "from": "STL",
             "from_name": "St. Louis Lambert International Airport",
-            "to": "MDW",
-            "to_name": "Chicago Midway International Airport",
-            "depart": "2027-03-12T17:50",
-            "arrive": "2027-03-12T18:55",
             "minutes": 65,
-            "airline": "Southwest",
-            "flight": "WN 133",
-            "plane": "Boeing 737MAX 8 Passenger"
+            "plane": "Boeing 737MAX 8 Passenger",
+            "to": "MDW",
+            "to_name": "Chicago Midway International Airport"
           },
           {
+            "airline": "Southwest",
+            "arrive": "2027-03-13T00:10",
+            "depart": "2027-03-12T21:45",
+            "flight": "WN 4420",
             "from": "MDW",
             "from_name": "Chicago Midway International Airport",
-            "to": "SAN",
-            "to_name": "San Diego International Airport",
-            "depart": "2027-03-12T21:45",
-            "arrive": "2027-03-13T00:10",
             "minutes": 265,
-            "airline": "Southwest",
-            "flight": "WN 4420",
-            "plane": "Boeing 737MAX 8 Passenger"
+            "plane": "Boeing 737MAX 8 Passenger",
+            "to": "SAN",
+            "to_name": "San Diego International Airport"
           }
         ]
       },

@@ -1,8 +1,10 @@
 {
   "trip_id": "austria-bavaria-summer",
-  "captured_at": "2026-12-23T04:06:27.598708+00:00",
+  "captured_at": "2026-12-23T19:44:28.488493+00:00",
   "queries_made": 3,
-  "errors": [],
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
   "quotes": [
     {
       "trip_id": "austria-bavaria-summer",
