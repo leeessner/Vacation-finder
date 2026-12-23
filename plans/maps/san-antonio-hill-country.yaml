@@ -1,0 +1,14 @@
+places:
+  - {name: "River Walk (stay)", kind: stay, days: [1, 2, 3, 4], at: [29.4241, -98.4880], area: "San Antonio"}
+  - {name: "Fredericksburg (stay)", kind: stay, days: [5, 6], at: [30.2752, -98.8720], area: "Hill Country"}
+  - {name: "San Antonio airport (SAT)", kind: airport, days: [1, 7], at: [29.5337, -98.4698], area: "San Antonio"}
+  - {name: The Alamo, days: [2], at: [29.4260, -98.4861], area: "San Antonio"}
+  - {name: La Villita, days: [2], at: [29.4210, -98.4900], area: "San Antonio"}
+  - {name: Mission San José, days: [3], at: [29.3618, -98.4796], area: "San Antonio"}
+  - {name: Mission Concepción, days: [3], at: [29.3900, -98.4920], area: "San Antonio"}
+  - {name: Mission Espada, days: [3], at: [29.3180, -98.4520], area: "San Antonio"}
+  - {name: The Pearl, days: [3], at: [29.4426, -98.4797], area: "San Antonio"}
+  - {name: Natural Bridge Caverns, days: [4], at: [29.6920, -98.3425], area: "Hill Country"}
+  - {name: Gruene, days: [4], at: [29.7380, -98.1050], area: "Hill Country"}
+  - {name: Enchanted Rock, days: [6], at: [30.4960, -98.8190], area: "Hill Country"}
+  - {name: "Sauer-Beckmann farm (LBJ state park)", days: [6], at: [30.2390, -98.6280], area: "Hill Country"}

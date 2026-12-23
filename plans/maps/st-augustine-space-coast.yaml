@@ -1,0 +1,14 @@
+places:
+  - {name: "Cocoa Beach (stay)", kind: stay, days: [1, 2], at: [28.3200, -80.6080], area: "Space Coast"}
+  - {name: "St. Augustine old town (stay)", kind: stay, days: [3, 4, 5, 6], at: [29.8920, -81.3130], area: "St. Augustine"}
+  - {name: "Orlando airport (MCO)", kind: airport, days: [1, 7], at: [28.4312, -81.3081], area: "Space Coast"}
+  - {name: Cocoa Beach Pier, days: [1], at: [28.3684, -80.6026], area: "Space Coast"}
+  - {name: Kennedy Space Center, days: [2], at: [28.5244, -80.6820], area: "Space Coast"}
+  - {name: Ponce Inlet lighthouse, days: [3], at: [29.0806, -80.9278], area: "Space Coast"}
+  - {name: St. George Street, days: [3], at: [29.8955, -81.3134], area: "St. Augustine"}
+  - {name: Castillo de San Marcos, days: [4], at: [29.8979, -81.3115], area: "St. Augustine"}
+  - {name: St. Augustine Lighthouse, days: [5], at: [29.8853, -81.2885], area: "St. Augustine"}
+  - {name: Anastasia State Park beach, days: [5], at: [29.8690, -81.2700], area: "St. Augustine"}
+  - {name: Fountain of Youth park, days: [6], at: [29.9038, -81.3155], area: "St. Augustine"}
+  - {name: "St. Augustine Distillery (parents)", days: [6], at: [29.8935, -81.3200], area: "St. Augustine"}
+  - {name: "Fort Matanzas (option)", kind: option, days: [], at: [29.7151, -81.2393], area: "St. Augustine"}

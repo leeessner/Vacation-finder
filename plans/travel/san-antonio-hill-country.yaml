@@ -1,0 +1,7 @@
+legs:
+  - {day: 1, kind: from_airport, mode: car, from: "San Antonio airport (SAT)", to: "River Walk", minutes: 20, note: "rental minivan"}
+  - {day: 5, mode: car, from: "San Antonio", to: "Fredericksburg", depart: "10:00", minutes: 90}
+  - {day: 7, kind: to_airport, mode: car, from: "Fredericksburg", to: "San Antonio airport (SAT)", minutes: 80}
+timed:
+  - {day: 2, what: "The Alamo, timed entry (opens 9:00)", leave: "08:45", arrive: "08:55", how: "a short walk"}
+  - {day: 6, what: "Enchanted Rock: arrive early, the lot fills (day pass reserved)", leave: "08:00", arrive: "08:30", how: "minivan, ~25 min"}

@@ -1,0 +1,8 @@
+legs:
+  - {day: 1, kind: from_airport, mode: car, from: "Phoenix airport (PHX)", to: "Sedona", minutes: 120, note: "via Montezuma Castle (add an hour)"}
+  - {day: 4, mode: car, from: "Sedona", to: "Williams", depart: "08:45", minutes: 75}
+  - {day: 4, mode: train, from: "Williams", to: "Grand Canyon South Rim", depart: "10:30", minutes: 135, note: "Grand Canyon Railway; back at 4:30, into Williams about 6:45"}
+  - {day: 5, mode: car, from: "Williams", to: "Scottsdale", depart: "09:30", minutes: 165}
+  - {day: 7, kind: to_airport, mode: car, from: "Scottsdale", to: "Phoenix airport (PHX)", minutes: 25}
+timed:
+  - {day: 4, what: "Wild West show at the Williams depot before the 10:30 train", arrive: "09:45"}

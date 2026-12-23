@@ -1,0 +1,7 @@
+legs:
+  - {day: 1, kind: from_airport, mode: car, from: "Orlando airport (MCO)", to: "Cocoa Beach", minutes: 50, note: "rental minivan"}
+  - {day: 3, mode: car, from: "Cocoa Beach", to: "St. Augustine", depart: "09:30", minutes: 105, note: "add an hour for the Ponce Inlet lighthouse"}
+  - {day: 7, kind: to_airport, mode: car, from: "St. Augustine", to: "Orlando airport (MCO)", minutes: 105, note: "return the van at the airport"}
+timed:
+  - {day: 2, what: "Kennedy Space Center opens 9:00 (check)", leave: "08:20", arrive: "08:45", how: "car, ~25 min"}
+  - {day: 4, what: "Castillo de San Marcos opens 9:00; cannon firings on set days (check)", leave: "08:45", arrive: "08:55", how: "a short walk"}

@@ -1,0 +1,8 @@
+legs:
+  - {day: 1, kind: from_airport, mode: taxi, from: "San Juan airport (SJU)", to: "Old San Juan", minutes: 20, note: "a van taxi for six (fixed fares)"}
+  - {day: 3, mode: car, from: "Old San Juan", to: "El Yunque", depart: "08:00", minutes: 50, note: "rental car for the day; timed road entry (check)"}
+  - {day: 5, mode: car, from: "Old San Juan", to: "Hacienda Buena Vista", depart: "08:00", minutes: 90, note: "rental car for the day"}
+  - {day: 7, kind: to_airport, mode: taxi, from: "Old San Juan", to: "San Juan airport (SJU)", minutes: 20}
+timed:
+  - {day: 2, what: "El Morro opens 9:00", leave: "08:40", arrive: "08:55", how: "a 15-minute walk"}
+  - {day: 4, what: "San Cristóbal opens 9:00", leave: "08:45", arrive: "08:55", how: "a short walk"}

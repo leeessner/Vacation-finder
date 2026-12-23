@@ -1,0 +1,13 @@
+places:
+  - {name: "Apartment in Old San Juan (stay)", kind: stay, days: [1, 2, 3, 4, 5, 6], at: [18.4655, -66.1140], area: "San Juan"}
+  - {name: "San Juan airport (SJU)", kind: airport, days: [1, 7], at: [18.4394, -66.0018], area: "San Juan"}
+  - {name: Paseo de la Princesa, days: [1], at: [18.4630, -66.1170], area: "San Juan"}
+  - {name: "Castillo San Felipe del Morro", days: [2], at: [18.4710, -66.1240], area: "San Juan"}
+  - {name: "Plaza del Quinto Centenario", days: [2], at: [18.4690, -66.1210], area: "San Juan"}
+  - {name: "El Yunque (rainforest)", days: [3], at: [18.3210, -65.8170], area: "East coast"}
+  - {name: "Luquillo beach and kiosks", days: [3], at: [18.3800, -65.7160], area: "East coast"}
+  - {name: "Castillo San Cristóbal", days: [4], at: [18.4673, -66.1110], area: "San Juan"}
+  - {name: Escambrón beach, days: [4], at: [18.4660, -66.0880], area: "San Juan"}
+  - {name: "Hacienda Buena Vista (coffee)", days: [5], at: [18.0700, -66.6510], area: Ponce}
+  - {name: "Ponce firehouse (Parque de Bombas)", days: [5], at: [18.0115, -66.6140], area: Ponce}
+  - {name: "Casa Bacardí (parents)", days: [6], at: [18.4580, -66.1390], area: "San Juan"}
