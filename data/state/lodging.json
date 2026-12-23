@@ -551,6 +551,27 @@
         "total_price": 939.0
       }
     },
+    "san-diego-spring-break|San Diego, CA|2027-03-12|2027-03-18": {
+      "checked_on": "2026-12-23",
+      "note": "",
+      "quote": {
+        "board_type": "",
+        "check_in": "2027-03-12",
+        "check_out": "2027-03-18",
+        "currency": "USD",
+        "deep_link": "https://www.google.com/travel/search?q=10%20Mins%20to%20the%20Beach%2C%20La%20Jolla%20and%20UCSD%21%20San%20Diego%2C%20CA&checkin=2027-03-12&checkout=2027-03-18",
+        "destination": "San Diego, CA",
+        "distance_miles": 3.8,
+        "nights": 6,
+        "property_id": "ChoQgZSdvo_LxsWTARoNL2cvMTF6NmJjc3B5YhAC",
+        "property_name": "10 Mins to the Beach, La Jolla and UCSD!",
+        "rating": 4.828794,
+        "refundable": null,
+        "source": "google_hotels",
+        "stars": null,
+        "total_price": 1517.0
+      }
+    },
     "smokies-spring-break|Gatlinburg, TN|2027-03-12|2027-03-16": {
       "checked_on": "2026-12-19",
       "note": "",
@@ -570,6 +591,48 @@
         "source": "google_hotels",
         "stars": null,
         "total_price": 729.0
+      }
+    },
+    "socal-spring-break|Carlsbad, CA|2027-03-16|2027-03-18": {
+      "checked_on": "2026-12-23",
+      "note": "",
+      "quote": {
+        "board_type": "",
+        "check_in": "2027-03-16",
+        "check_out": "2027-03-18",
+        "currency": "USD",
+        "deep_link": "https://www.google.com/travel/search?q=Hyatt%20Place%20San%20Diego/Vista-Carlsbad%20Carlsbad%2C%20CA&checkin=2027-03-16&checkout=2027-03-18",
+        "destination": "Carlsbad, CA",
+        "distance_miles": 3.9,
+        "nights": 2,
+        "property_id": "ChkIyZqfi52QhPvWARoML2cvMTFjZmIyYzFmEAE",
+        "property_name": "Hyatt Place San Diego/Vista-Carlsbad",
+        "rating": 4.1,
+        "refundable": null,
+        "source": "google_hotels",
+        "stars": 3.0,
+        "total_price": 568.0
+      }
+    },
+    "socal-spring-break|Long Beach, CA|2027-03-12|2027-03-16": {
+      "checked_on": "2026-12-23",
+      "note": "",
+      "quote": {
+        "board_type": "",
+        "check_in": "2027-03-12",
+        "check_out": "2027-03-16",
+        "currency": "USD",
+        "deep_link": "https://www.google.com/travel/search?q=Parking/2bd/2b/WIFI/Smart%20TVs/Walk%20to%20Food/Fun%20Long%20Beach%2C%20CA&checkin=2027-03-12&checkout=2027-03-16",
+        "destination": "Long Beach, CA",
+        "distance_miles": 2.0,
+        "nights": 4,
+        "property_id": "ChkQ2raM49yM2KdXGg0vZy8xMXp4aGIxczFyEAI",
+        "property_name": "Parking/2bd/2b/WIFI/Smart TVs/Walk to Food/Fun",
+        "rating": 4.65,
+        "refundable": null,
+        "source": "google_hotels",
+        "stars": null,
+        "total_price": 962.0
       }
     },
     "spain-barcelona-madrid|Barcelona, Spain|2027-06-05|2027-06-10": {

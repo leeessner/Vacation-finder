@@ -369,6 +369,80 @@
     "typical_high": null,
     "typical_low": null
   },
+  "san-diego-spring-break": {
+    "checked_on": "2026-12-23",
+    "depart": "2027-03-12",
+    "level": "",
+    "lowest": 2739.0,
+    "outbound": [
+      {
+        "airline": "Frontier",
+        "arrive": "2027-03-12T20:33",
+        "depart": "2027-03-12T19:02",
+        "flight": "F9 4567",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 151,
+        "plane": "Airbus A321",
+        "to": "DEN",
+        "to_name": "Denver International Airport"
+      },
+      {
+        "airline": "Frontier",
+        "arrive": "2027-03-12T23:58",
+        "depart": "2027-03-12T22:29",
+        "flight": "F9 4989",
+        "from": "DEN",
+        "from_name": "Denver International Airport",
+        "minutes": 149,
+        "plane": "Airbus A320neo",
+        "to": "SAN",
+        "to_name": "San Diego International Airport"
+      }
+    ],
+    "return_": "2027-03-18",
+    "short_layovers": true,
+    "trip_id": "san-diego-spring-break",
+    "typical_high": null,
+    "typical_low": null
+  },
+  "socal-spring-break": {
+    "checked_on": "2026-12-23",
+    "depart": "2027-03-12",
+    "level": "",
+    "lowest": 3150.0,
+    "outbound": [
+      {
+        "airline": "Southwest",
+        "arrive": "2027-03-12T07:20",
+        "depart": "2027-03-12T05:10",
+        "flight": "WN 4119",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 130,
+        "plane": "Boeing 737MAX 8 Passenger",
+        "to": "HOU",
+        "to_name": "William P. Hobby Airport"
+      },
+      {
+        "airline": "Southwest",
+        "arrive": "2027-03-12T10:00",
+        "depart": "2027-03-12T08:20",
+        "flight": "WN 4799",
+        "from": "HOU",
+        "from_name": "William P. Hobby Airport",
+        "minutes": 220,
+        "plane": "Boeing 737MAX 8 Passenger",
+        "to": "LGB",
+        "to_name": "Long Beach Airport"
+      }
+    ],
+    "return_": "2027-03-18",
+    "short_layovers": true,
+    "trip_id": "socal-spring-break",
+    "typical_high": null,
+    "typical_low": null
+  },
   "spain-barcelona-madrid": {
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
