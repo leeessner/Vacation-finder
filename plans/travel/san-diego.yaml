@@ -1,0 +1,7 @@
+legs:
+  - {day: 1, kind: from_airport, mode: car, from: "San Diego airport (SAN)", to: "Rental by Mission Bay", minutes: 15, note: "minivan from the rental-car center"}
+  - {day: 7, kind: to_airport, mode: car, from: "Rental by Mission Bay", to: "San Diego airport (SAN)", minutes: 30, note: "return the van at the rental-car center, then the shuttle"}
+timed:
+  - {day: 2, what: "San Diego Zoo opens 9:00", leave: "08:30", arrive: "08:50", how: "minivan, ~15 min"}
+  - {day: 3, what: "LEGOLAND opens about 10:00 (check)", leave: "09:00", arrive: "09:45", how: "minivan up I-5, ~35 min, then parking"}
+  - {day: 4, what: "La Jolla tide pools at low tide (check the tide table)", how: "minivan, ~20 min"}

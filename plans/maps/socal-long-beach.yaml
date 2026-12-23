@@ -1,0 +1,12 @@
+places:
+  - {name: "Rental in Belmont Shore (stay)", kind: stay, days: [1, 2, 3, 4], at: [33.7590, -118.1450], area: "Long Beach"}
+  - {name: "Long Beach airport (LGB)", kind: airport, days: [1], at: [33.8177, -118.1516], area: "Long Beach"}
+  - {name: Aquarium of the Pacific, days: [2], at: [33.7620, -118.1966], area: "Long Beach"}
+  - {name: Disneyland, days: [3], at: [33.8121, -117.9190], area: "Orange County"}
+  - {name: "La Brea Tar Pits", days: [4], at: [34.0631, -118.3560], area: "Los Angeles"}
+  - {name: Griffith Observatory, days: [4], at: [34.1184, -118.3004], area: "Los Angeles"}
+  - {name: Santa Monica Pier, days: [4], at: [34.0100, -118.4961], area: "Los Angeles"}
+  - {name: "Crystal Cove tide pools", days: [5], at: [33.5705, -117.8390], area: "Orange County"}
+  - {name: "Hotel by Legoland (stay)", kind: stay, days: [5, 6], at: [33.1290, -117.3100], area: Carlsbad}
+  - {name: "LEGOLAND California", days: [6], at: [33.1264, -117.3115], area: Carlsbad}
+  - {name: "San Diego airport (SAN)", kind: airport, days: [7], at: [32.7338, -117.1933], area: Carlsbad}

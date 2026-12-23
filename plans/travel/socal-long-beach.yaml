@@ -1,0 +1,9 @@
+legs:
+  - {day: 1, kind: from_airport, mode: car, from: "Long Beach airport (LGB)", to: "Rental in Belmont Shore", minutes: 15, note: "minivan from the airport lot"}
+  - {day: 5, mode: car, from: "Long Beach", to: "Carlsbad", depart: "10:00", minutes: 90, note: "down the coast; add an hour or two for Crystal Cove's tide pools"}
+  - {day: 7, kind: to_airport, mode: car, from: "Carlsbad", to: "San Diego airport (SAN)", minutes: 45, note: "return the van at the rental-car center (one-way drop-off)"}
+timed:
+  - {day: 3, what: "Disneyland rope drop (opens about 8:00; check)", leave: "07:15", arrive: "07:50", how: "minivan, ~30 min, then the parking tram"}
+  - {day: 4, what: "La Brea Tar Pits opens 9:30", leave: "08:30", arrive: "09:20", how: "minivan, ~45–60 min in traffic"}
+  - {day: 4, what: "Griffith Observatory building opens at noon on weekdays (the grounds earlier)", leave: "11:30", arrive: "11:55", how: "minivan, ~25 min"}
+  - {day: 6, what: "LEGOLAND opens about 10:00 (check)", leave: "09:30", arrive: "09:45", how: "a few minutes from the hotel"}
