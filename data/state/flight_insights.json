@@ -1,5 +1,6 @@
 {
   "austria-bavaria-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -37,6 +38,7 @@
     "typical_low": null
   },
   "belgium-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -74,6 +76,7 @@
     "typical_low": null
   },
   "florence-tuscany-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -111,6 +114,7 @@
     "typical_low": null
   },
   "greece-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -148,6 +152,7 @@
     "typical_low": null
   },
   "london-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -185,6 +190,7 @@
     "typical_low": null
   },
   "milan-lake-como-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -222,6 +228,7 @@
     "typical_low": null
   },
   "nice-riviera": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -259,6 +266,7 @@
     "typical_low": null
   },
   "paris-versailles": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -296,6 +304,7 @@
     "typical_low": null
   },
   "portugal-azores-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -333,6 +342,7 @@
     "typical_low": null
   },
   "rome-summer": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",
@@ -370,32 +380,35 @@
     "typical_low": null
   },
   "san-diego-spring-break": {
+    "airlines": [
+      "WN"
+    ],
     "checked_on": "2026-12-23",
     "depart": "2027-03-12",
     "level": "",
-    "lowest": 2739.0,
+    "lowest": 3111.0,
     "outbound": [
       {
-        "airline": "Frontier",
-        "arrive": "2027-03-12T20:33",
-        "depart": "2027-03-12T19:02",
-        "flight": "F9 4567",
+        "airline": "Southwest",
+        "arrive": "2027-03-12T18:55",
+        "depart": "2027-03-12T17:50",
+        "flight": "WN 133",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 151,
-        "plane": "Airbus A321",
-        "to": "DEN",
-        "to_name": "Denver International Airport"
+        "minutes": 65,
+        "plane": "Boeing 737MAX 8 Passenger",
+        "to": "MDW",
+        "to_name": "Chicago Midway International Airport"
       },
       {
-        "airline": "Frontier",
-        "arrive": "2027-03-12T23:58",
-        "depart": "2027-03-12T22:29",
-        "flight": "F9 4989",
-        "from": "DEN",
-        "from_name": "Denver International Airport",
-        "minutes": 149,
-        "plane": "Airbus A320neo",
+        "airline": "Southwest",
+        "arrive": "2027-03-13T00:10",
+        "depart": "2027-03-12T21:45",
+        "flight": "WN 4420",
+        "from": "MDW",
+        "from_name": "Chicago Midway International Airport",
+        "minutes": 265,
+        "plane": "Boeing 737MAX 8 Passenger",
         "to": "SAN",
         "to_name": "San Diego International Airport"
       }
@@ -407,10 +420,13 @@
     "typical_low": null
   },
   "socal-spring-break": {
+    "airlines": [
+      "WN"
+    ],
     "checked_on": "2026-12-23",
     "depart": "2027-03-12",
     "level": "",
-    "lowest": 3150.0,
+    "lowest": 3532.0,
     "outbound": [
       {
         "airline": "Southwest",
@@ -444,6 +460,7 @@
     "typical_low": null
   },
   "spain-barcelona-madrid": {
+    "airlines": [],
     "checked_on": "2026-12-19",
     "depart": "2027-06-04",
     "level": "",

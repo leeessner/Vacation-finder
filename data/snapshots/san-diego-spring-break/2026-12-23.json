@@ -1,7 +1,7 @@
 {
   "trip_id": "san-diego-spring-break",
-  "captured_at": "2026-12-23T03:43:16.448756+00:00",
-  "queries_made": 3,
+  "captured_at": "2026-12-23T04:06:44.789039+00:00",
+  "queries_made": 0,
   "errors": [],
   "quotes": [
     {
@@ -16,7 +16,7 @@
         "destination": "SAN",
         "depart_date": "2027-03-12",
         "return_date": "2027-03-18",
-        "total_price": 2739.0,
+        "total_price": 2603.7,
         "currency": "USD",
         "carriers": [],
         "stops_out": null,
@@ -27,26 +27,26 @@
           {
             "from": "STL",
             "from_name": "St. Louis Lambert International Airport",
-            "to": "DEN",
-            "to_name": "Denver International Airport",
-            "depart": "2027-03-12T19:02",
-            "arrive": "2027-03-12T20:33",
-            "minutes": 151,
-            "airline": "Frontier",
-            "flight": "F9 4567",
-            "plane": "Airbus A321"
+            "to": "MDW",
+            "to_name": "Chicago Midway International Airport",
+            "depart": "2027-03-12T17:50",
+            "arrive": "2027-03-12T18:55",
+            "minutes": 65,
+            "airline": "Southwest",
+            "flight": "WN 133",
+            "plane": "Boeing 737MAX 8 Passenger"
           },
           {
-            "from": "DEN",
-            "from_name": "Denver International Airport",
+            "from": "MDW",
+            "from_name": "Chicago Midway International Airport",
             "to": "SAN",
             "to_name": "San Diego International Airport",
-            "depart": "2027-03-12T22:29",
-            "arrive": "2027-03-12T23:58",
-            "minutes": 149,
-            "airline": "Frontier",
-            "flight": "F9 4989",
-            "plane": "Airbus A320neo"
+            "depart": "2027-03-12T21:45",
+            "arrive": "2027-03-13T00:10",
+            "minutes": 265,
+            "airline": "Southwest",
+            "flight": "WN 4420",
+            "plane": "Boeing 737MAX 8 Passenger"
           }
         ]
       },
@@ -71,12 +71,12 @@
       "ground_notes": "Plan's fixed costs: minivan, Legoland, the zoo, parking, food",
       "travel_mode": "air",
       "flights_expected": true,
-      "flight_cost": 2739.0,
+      "flight_cost": 2603.7,
       "lodging_cost": 1517.0,
-      "total_cost": 7356.0,
+      "total_cost": 7220.7,
       "is_complete": true,
       "notes": [
-        "airfare from this week's Google Flights check (the free daily check found none for this route)"
+        "companion pass: one seat free (saves about 507; the companion pays about 11 in taxes)"
       ]
     },
     {
@@ -96,7 +96,9 @@
       "lodging_cost": 0.0,
       "total_cost": 3100.0,
       "is_complete": false,
-      "notes": []
+      "notes": [
+        "no WN fare yet: this trip is priced by the weekly check only"
+      ]
     }
   ]
 }

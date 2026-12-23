@@ -1,7 +1,7 @@
 {
   "trip_id": "socal-spring-break",
-  "captured_at": "2026-12-23T03:43:19.834924+00:00",
-  "queries_made": 4,
+  "captured_at": "2026-12-23T04:06:45.000062+00:00",
+  "queries_made": 0,
   "errors": [],
   "quotes": [
     {
@@ -16,7 +16,7 @@
         "destination": "LGB",
         "depart_date": "2027-03-12",
         "return_date": "2027-03-18",
-        "total_price": 3150.0,
+        "total_price": 2954.53,
         "currency": "USD",
         "carriers": [],
         "stops_out": null,
@@ -71,12 +71,12 @@
       "ground_notes": "Plan's fixed costs: minivan (one-way drop-off), Disneyland day, Legoland, the aquarium, parking, food",
       "travel_mode": "air",
       "flights_expected": true,
-      "flight_cost": 3150.0,
+      "flight_cost": 2954.53,
       "lodging_cost": 1530.0,
-      "total_cost": 9030.0,
+      "total_cost": 8834.53,
       "is_complete": true,
       "notes": [
-        "airfare from this week's Google Flights check (the free daily check found none for this route)"
+        "companion pass: one seat free (saves about 577; the companion pays about 11 in taxes)"
       ]
     },
     {
@@ -97,6 +97,7 @@
       "total_cost": 4350.0,
       "is_complete": false,
       "notes": [
+        "no WN fare yet: this trip is priced by the weekly check only",
         "no lodging price yet for Long Beach, CA, Carlsbad, CA"
       ]
     }

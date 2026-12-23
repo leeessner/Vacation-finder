@@ -444,31 +444,31 @@
     "origin": "STL",
     "outbound": [
       {
-        "airline": "Frontier",
-        "arrive": "2027-03-12T20:33",
-        "depart": "2027-03-12T19:02",
-        "flight": "F9 4567",
+        "airline": "Southwest",
+        "arrive": "2027-03-12T18:55",
+        "depart": "2027-03-12T17:50",
+        "flight": "WN 133",
         "from": "STL",
         "from_name": "St. Louis Lambert International Airport",
-        "minutes": 151,
-        "plane": "Airbus A321",
-        "to": "DEN",
-        "to_name": "Denver International Airport"
+        "minutes": 65,
+        "plane": "Boeing 737MAX 8 Passenger",
+        "to": "MDW",
+        "to_name": "Chicago Midway International Airport"
       },
       {
-        "airline": "Frontier",
-        "arrive": "2027-03-12T23:58",
-        "depart": "2027-03-12T22:29",
-        "flight": "F9 4989",
-        "from": "DEN",
-        "from_name": "Denver International Airport",
-        "minutes": 149,
-        "plane": "Airbus A320neo",
+        "airline": "Southwest",
+        "arrive": "2027-03-13T00:10",
+        "depart": "2027-03-12T21:45",
+        "flight": "WN 4420",
+        "from": "MDW",
+        "from_name": "Chicago Midway International Airport",
+        "minutes": 265,
+        "plane": "Boeing 737MAX 8 Passenger",
         "to": "SAN",
         "to_name": "San Diego International Airport"
       }
     ],
-    "price": 2739.0,
+    "price": 2603.7,
     "return_date": "2027-03-18",
     "source": "google_flights_weekly"
   },
@@ -511,7 +511,7 @@
         "to_name": "Long Beach Airport"
       }
     ],
-    "price": 3150.0,
+    "price": 2954.53,
     "return_date": "2027-03-18",
     "source": "google_flights_weekly"
   },
