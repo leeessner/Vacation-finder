@@ -459,6 +459,37 @@ def cmd_digest(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_explore(args: argparse.Namespace) -> int:
+    """Which airports a carrier flies to from home, with one-way fares."""
+    from . import explore as explore_mod
+
+    def codes(text: str) -> list[str]:
+        return [c.strip().upper() for c in text.split(",") if c.strip()]
+
+    def days(text: str) -> list[date]:
+        return [date.fromisoformat(d.strip()) for d in text.split(",") if d.strip()]
+
+    out_days, back_days = days(args.out_dates), days(args.back_dates)
+    dests = codes(args.to)
+    if not (dests and out_days and back_days):
+        print("explore needs --to, --out-dates and --back-dates", file=sys.stderr)
+        return 2
+    try:
+        routes = explore_mod.explore(args.origin.upper(), dests, out_days, back_days, args.airline)
+    except RuntimeError as exc:
+        print(exc, file=sys.stderr)
+        return 1
+    text = explore_mod.report(routes, args.origin.upper(), args.airline, args.seats,
+                              out_days, back_days)
+    print(text)
+    if args.write:
+        path = Path(args.write)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text + "\n")
+        print(f"\nwrote {path}")
+    return 0
+
+
 def cmd_dashboard(args: argparse.Namespace) -> int:
     config = _load(args.config)
     path = dashboard_mod.build(
@@ -840,6 +871,15 @@ def build_parser() -> argparse.ArgumentParser:
     )
     track.set_defaults(func=cmd_track)
     add("digest", help="send the scheduled update").set_defaults(func=cmd_digest)
+    explore = add("explore", help="one-way fares from home to a list of airports (free, no SerpApi)")
+    explore.add_argument("--origin", default="STL")
+    explore.add_argument("--to", required=True, help="comma-separated airport codes")
+    explore.add_argument("--out-dates", required=True, help="comma-separated YYYY-MM-DD")
+    explore.add_argument("--back-dates", required=True, help="comma-separated YYYY-MM-DD")
+    explore.add_argument("--airline", default="", help="highlight one airline, e.g. Southwest")
+    explore.add_argument("--seats", type=int, default=6, help="seats for the party price")
+    explore.add_argument("--write", default="", help="also write the report to this file")
+    explore.set_defaults(func=cmd_explore)
     add("dashboard", help="rebuild docs/index.html").set_defaults(func=cmd_dashboard)
     add(
         "doctor", help="make one live call to each source and show what came back"
