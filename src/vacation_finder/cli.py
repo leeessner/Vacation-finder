@@ -289,6 +289,8 @@ def cmd_track(args: argparse.Namespace) -> int:
     from .lodging import first_look_slots
 
     priority = first_look_slots(config, today, look)
+    if getattr(args, "flights_only", False):
+        priority = {}          # a first look at the flights alone: no hotel searches
 
     # Weekly mode: every paid search happens on the check day, in one pass
     # (anything not checked in the last WEEKLY_SLACK_DAYS is redone), and the
@@ -864,6 +866,10 @@ def build_parser() -> argparse.ArgumentParser:
     track.add_argument(
         "--first-look", default="", metavar="IDS",
         help="comma-separated trip ids to price once now (first date window), ahead of the queue",
+    )
+    track.add_argument(
+        "--flights-only", action="store_true",
+        help="with --first-look: check those trips' flights only, no hotel searches",
     )
     track.add_argument(
         "--reserve", type=int, default=None, metavar="N",

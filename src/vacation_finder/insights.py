@@ -51,6 +51,7 @@ class FlightInsight:
     # Fetched with the short-connection preference (checks from before it
     # existed are redone once).
     short_layovers: bool = False
+    airlines: tuple = ()             # the airline filter the check used, if any
 
     def phrase(self, currency_symbol: str = "$") -> str:
         parts = []
@@ -83,6 +84,7 @@ class FlightInsight:
                 typical_high=raw.get("typical_high"),
                 outbound=tuple(raw.get("outbound") or ()),
                 short_layovers=bool(raw.get("short_layovers", False)),
+                airlines=tuple(raw.get("airlines") or ()),
             )
         except (KeyError, TypeError, ValueError):
             return None
@@ -127,6 +129,9 @@ def due(
             return 10_000
         # A fare found before the time limit, on a flight over it, is redone.
         if config.settings.max_layover_hours and not known.short_layovers:
+            return 10_000
+        # A check made with a different airline filter doesn't count.
+        if tuple(known.airlines) != tuple(trip.flights.airlines):
             return 10_000
         limit = config.settings.max_flight_hours
         minutes = total_minutes(known.outbound) if known.outbound else None
@@ -176,6 +181,7 @@ def fetch(client, trip: Trip, config: Config, today: date) -> FlightInsight | No
         "infants_on_lap": party.infants,
         "stops": STOPS_CODE.get(trip.flights.max_stops, 0),
         "currency": config.settings.currency,
+        **({"include_airlines": ",".join(trip.flights.airlines)} if trip.flights.airlines else {}),
         "gl": "us",
         "hl": "en",
     }
@@ -222,6 +228,7 @@ def fetch(client, trip: Trip, config: Config, today: date) -> FlightInsight | No
         typical_high=_num(typical[1] if len(typical) > 1 else None),
         outbound=from_serpapi(cheapest) if cheapest else (),
         short_layovers=True,
+        airlines=tuple(trip.flights.airlines),
     )
 
 

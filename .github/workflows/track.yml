@@ -15,6 +15,11 @@ on:
         description: "Trip ids to price once now, ahead of the queue (comma-separated; blank for a normal run)"
         required: false
         default: ""
+      flights_only:
+        description: "With first_look: check flights only, no hotel searches"
+        required: false
+        type: boolean
+        default: false
       reserve:
         description: "This run only: searches to keep back (blank = the configured reserve; 0 spends it)"
         required: false
@@ -56,9 +61,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           FIRST_LOOK: ${{ inputs.first_look }}
           RESERVE: ${{ inputs.reserve }}
+          FLIGHTS_ONLY: ${{ inputs.flights_only && '--flights-only' || '' }}
         run: >-
           PYTHONPATH=src python -m vacation_finder track --verbose --first-look "$FIRST_LOOK"
-          ${RESERVE:+--reserve "$RESERVE"}
+          ${RESERVE:+--reserve "$RESERVE"} $FLIGHTS_ONLY
 
       - name: Commit the day's prices
         run: |

@@ -197,6 +197,14 @@ class TripPricer:
         candidates: list[FlightQuote] = []
         notes: list[str] = []
         open_jaw = bool(return_from) and return_from != destination
+        if trip.flights.airlines:
+            # The free daily sources can't filter by airline; only the weekly
+            # check (asked for these airlines alone) can price this trip.
+            fare = self._insight_fare(trip, destination, depart, ret)
+            if fare is None:
+                return None, [f"no {'/'.join(trip.flights.airlines)} fare yet: "
+                              "this trip is priced by the weekly check only"]
+            return _with_companion(trip, fare, notes), notes
 
         for origin in trip.origins:
             api_quote = None
@@ -242,9 +250,9 @@ class TripPricer:
             fallback = self._insight_fare(trip, destination, depart, ret)
             if fallback is not None:
                 notes.append("airfare from this week's Google Flights check (the free daily check found none for this route)")
-                return fallback, notes
+                return _with_companion(trip, fallback, notes), notes
             return None, notes
-        best = min(candidates, key=lambda q: q.total_price)
+        best = _with_companion(trip, min(candidates, key=lambda q: q.total_price), notes)
         if "scaled" in best.source:
             notes.append(
                 "airfare estimated: a smaller party's fare scaled to yours "
@@ -437,3 +445,22 @@ def _combine_stays(
         rating=min(ratings) if ratings else None,
         source="+".join(sorted({q.source for q in found})),
     )
+
+
+# What a companion still pays on Southwest: the government's security fee,
+# $5.60 each way. A rough figure; other taxes can apply on some routes.
+COMPANION_TAXES = 11.20
+
+
+def _with_companion(trip: Trip, quote: FlightQuote, notes: list[str]) -> FlightQuote:
+    """With a companion pass, one seat of the party fare is free but for taxes."""
+    if not trip.flights.companion_pass:
+        return quote
+    seats = trip.party.adult_equivalents + trip.party.child_seats
+    if seats < 2:
+        return quote
+    per_seat = quote.total_price / seats
+    notes.append(f"companion pass: one seat free (saves about {per_seat - COMPANION_TAXES:,.0f}; "
+                 f"the companion pays about {COMPANION_TAXES:,.0f} in taxes)")
+    return replace(quote, total_price=round(quote.total_price - per_seat + COMPANION_TAXES, 2))
+
