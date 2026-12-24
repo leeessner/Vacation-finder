@@ -1,0 +1,109 @@
+{
+  "trip_id": "socal-spring-break",
+  "captured_at": "2026-12-24T19:43:02.432735+00:00",
+  "queries_made": 0,
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
+  "quotes": [
+    {
+      "trip_id": "socal-spring-break",
+      "destination": "LGB \u2192 CLD",
+      "depart_date": "2027-03-12",
+      "return_date": "2027-03-18",
+      "nights": 6,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "LGB",
+        "depart_date": "2027-03-12",
+        "return_date": "2027-03-18",
+        "total_price": 2954.53,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "airline": "Southwest",
+            "arrive": "2027-03-12T07:20",
+            "depart": "2027-03-12T05:10",
+            "flight": "WN 4119",
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "minutes": 130,
+            "plane": "Boeing 737MAX 8 Passenger",
+            "to": "HOU",
+            "to_name": "William P. Hobby Airport"
+          },
+          {
+            "airline": "Southwest",
+            "arrive": "2027-03-12T10:00",
+            "depart": "2027-03-12T08:20",
+            "flight": "WN 4799",
+            "from": "HOU",
+            "from_name": "William P. Hobby Airport",
+            "minutes": 220,
+            "plane": "Boeing 737MAX 8 Passenger",
+            "to": "LGB",
+            "to_name": "Long Beach Airport"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "LGB \u2192 CLD",
+        "check_in": "2027-03-12",
+        "check_out": "2027-03-18",
+        "property_name": "Parking/2bd/2b/WIFI/Smart TVs/Walk to Food/Fun (4n) + Hyatt Place San Diego/Vista-Carlsbad (2n)",
+        "total_price": 1530.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 6,
+        "rating": 4.1,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 4350.0,
+      "ground_notes": "Plan's fixed costs: minivan (one-way drop-off), Disneyland day, Legoland, the aquarium, parking, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 2954.53,
+      "lodging_cost": 1530.0,
+      "total_cost": 8834.53,
+      "is_complete": true,
+      "notes": [
+        "companion pass: one seat free (saves about 577; the companion pays about 11 in taxes)",
+        "hotel price checked 1 day(s) ago",
+        "hotel price checked 1 day(s) ago"
+      ]
+    },
+    {
+      "trip_id": "socal-spring-break",
+      "destination": "LGB \u2192 CLD",
+      "depart_date": "2027-03-13",
+      "return_date": "2027-03-19",
+      "nights": 6,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 4350.0,
+      "ground_notes": "Plan's fixed costs: minivan (one-way drop-off), Disneyland day, Legoland, the aquarium, parking, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 4350.0,
+      "is_complete": false,
+      "notes": [
+        "no WN fare yet: this trip is priced by the weekly check only",
+        "no lodging price yet for Long Beach, CA, Carlsbad, CA"
+      ]
+    }
+  ]
+}
