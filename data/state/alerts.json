@@ -63,9 +63,17 @@
     "last_fired": "2026-12-22",
     "last_price": 10341.0
   },
+  "san-diego-spring-break:all_time_low": {
+    "last_fired": "2026-12-25",
+    "last_price": 7220.7
+  },
   "smokies-spring-break:all_time_low": {
     "last_fired": "2026-10-29",
     "last_price": 881.36
+  },
+  "socal-spring-break:all_time_low": {
+    "last_fired": "2026-12-25",
+    "last_price": 8834.53
   },
   "spain-barcelona-madrid:all_time_low": {
     "last_fired": "2026-10-29",
