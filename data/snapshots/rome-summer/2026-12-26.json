@@ -1,0 +1,121 @@
+{
+  "trip_id": "rome-summer",
+  "captured_at": "2026-12-26T18:33:01.330621+00:00",
+  "queries_made": 4,
+  "errors": [],
+  "quotes": [
+    {
+      "trip_id": "rome-summer",
+      "destination": "FCO",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-12",
+      "nights": 7,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "FCO",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-12",
+        "total_price": 8344.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "YUL",
+            "to_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "depart": "2027-06-04T12:45",
+            "arrive": "2027-06-04T16:26",
+            "minutes": 161,
+            "airline": "Air Canada",
+            "flight": "AC 1564",
+            "plane": "Airbus A220-300 Passenger"
+          },
+          {
+            "from": "YUL",
+            "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "to": "FCO",
+            "to_name": "Leonardo da Vinci International Airport",
+            "depart": "2027-06-04T19:25",
+            "arrive": "2027-06-05T09:15",
+            "minutes": 470,
+            "airline": "Air Canada",
+            "flight": "AC 892",
+            "plane": "Boeing 777"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "Rome, Italy",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-12",
+        "property_name": "Casa di Michele - Two-Bedroom Apartment",
+        "total_price": 936.0,
+        "currency": "USD",
+        "property_id": "ChkQvoW5yOOxhu1bGg0vZy8xMV8wZDZzZ3FxEAI",
+        "nights": 7,
+        "rating": 5.0,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "https://www.google.com/travel/search?q=Casa%20di%20Michele%20-%20Two-Bedroom%20Apartment%20Rome%2C%20Italy&checkin=2027-06-05&checkout=2027-06-12",
+        "distance_miles": 2.2
+      },
+      "ground_cost": 2250.0,
+      "ground_notes": "Plan's fixed costs: Vatican, Borghese, Colosseum, Ostia, taxis, food. The Vatican Key Master's tour isn't priced yet (standard tickets are used)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8344.0,
+      "lodging_cost": 936.0,
+      "total_cost": 11530.0,
+      "is_complete": true,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)"
+      ]
+    },
+    {
+      "trip_id": "rome-summer",
+      "destination": "FCO",
+      "depart_date": "2027-06-23",
+      "return_date": "2027-06-30",
+      "nights": 7,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 2250.0,
+      "ground_notes": "Plan's fixed costs: Vatican, Borghese, Colosseum, Ostia, taxis, food. The Vatican Key Master's tour isn't priced yet (standard tickets are used)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 2250.0,
+      "is_complete": false,
+      "notes": []
+    },
+    {
+      "trip_id": "rome-summer",
+      "destination": "FCO",
+      "depart_date": "2027-07-10",
+      "return_date": "2027-07-17",
+      "nights": 7,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 2250.0,
+      "ground_notes": "Plan's fixed costs: Vatican, Borghese, Colosseum, Ostia, taxis, food. The Vatican Key Master's tour isn't priced yet (standard tickets are used)",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 2250.0,
+      "is_complete": false,
+      "notes": []
+    }
+  ]
+}

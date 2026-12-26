@@ -1,7 +1,7 @@
 {
   "slots": {
     "austria-bavaria-summer|Hallbergmoos, Germany|2027-06-14|2027-06-15": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -18,32 +18,32 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 4.0,
-        "total_price": 236.0
+        "total_price": 214.0
       }
     },
     "austria-bavaria-summer|Munich, Germany|2027-06-05|2027-06-10": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-05",
         "check_out": "2027-06-10",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Hotel%20M%C3%BCnchen%20City%20Center%2C%20Affiliated%20by%20Meli%C3%A1%20Munich%2C%20Germany&checkin=2027-06-05&checkout=2027-06-10",
+        "deep_link": "https://www.google.com/travel/search?q=INNSiDE%20by%20Meli%C3%A1%20M%C3%BCnchen%20Parkstadt%20Schwabing%20Munich%2C%20Germany&checkin=2027-06-05&checkout=2027-06-10",
         "destination": "Munich, Germany",
-        "distance_miles": 0.9,
+        "distance_miles": 2.9,
         "nights": 5,
-        "property_id": "ChoIz5rxt-3uotmYARoNL2cvMTFzdHNfMmo5MhAB",
-        "property_name": "Hotel M\u00fcnchen City Center, Affiliated by Meli\u00e1",
+        "property_id": "ChcI8Lm32d2B5bNxGgsvZy8xdGhtal82dBAB",
+        "property_name": "INNSiDE by Meli\u00e1 M\u00fcnchen Parkstadt Schwabing",
         "rating": 4.0,
         "refundable": null,
         "source": "google_hotels",
         "stars": 4.0,
-        "total_price": 3196.0
+        "total_price": 2776.0
       }
     },
     "belgium-summer|Bruges, Belgium|2027-06-05|2027-06-09": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -56,15 +56,15 @@
         "nights": 4,
         "property_id": "ChoQnuyOyqD3zbP6ARoNL2cvMTF2MDV3cXY4MhAC",
         "property_name": "House of Puebla - Beautiful well-equipped rooms",
-        "rating": 4.9144144,
+        "rating": 4.914286,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1418.0
+        "total_price": 1424.0
       }
     },
     "belgium-summer|Brussels, Belgium|2027-06-09|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -81,32 +81,32 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 1444.0
+        "total_price": 1450.0
       }
     },
     "florence-tuscany-summer|Fiesole, Tuscany, Italy|2027-06-05|2027-06-10": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "no Fattoria di Maiano within 3 mi met the rules for these dates",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-05",
         "check_out": "2027-06-10",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Villa%20Morghen%20Fiesole%2C%20Tuscany%2C%20Italy&checkin=2027-06-05&checkout=2027-06-10",
+        "deep_link": "https://www.google.com/travel/search?q=Chez%20Moi%20B%26B%20Fiesole%2C%20Tuscany%2C%20Italy&checkin=2027-06-05&checkout=2027-06-10",
         "destination": "Fiesole, Tuscany, Italy",
-        "distance_miles": 2.0,
+        "distance_miles": 1.8,
         "nights": 5,
-        "property_id": "ChkI-OLPqv2-uJqNARoML2cvMWhmMDRqNGh0EAE",
-        "property_name": "Villa Morghen",
-        "rating": 4.5,
+        "property_id": "ChgIpdbw3-Kfx-rPARoLL2cvMXRkbXhyZ24QAQ",
+        "property_name": "Chez Moi B&B",
+        "rating": 4.3,
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 1526.0
+        "total_price": 1800.0
       }
     },
     "florence-tuscany-summer|Fiumicino, Italy|2027-06-12|2027-06-13": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -123,74 +123,74 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 286.0
+        "total_price": 288.0
       }
     },
     "florence-tuscany-summer|Siena, Italy|2027-06-10|2027-06-12": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-10",
         "check_out": "2027-06-12",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Ampio%20appartamento%206%20ospiti%20-%202%20camere%20-%20Vicino%20al%20Centro%20-%20ZTL%20Free%20-%20Two-Bedroom%20Apartment%20Siena%2C%20Italy&checkin=2027-06-10&checkout=2027-06-12",
+        "deep_link": "https://www.google.com/travel/search?q=Moderna%20in%20Centro%20con%20Vista%20Siena%2C%20Italy&checkin=2027-06-10&checkout=2027-06-12",
         "destination": "Siena, Italy",
-        "distance_miles": 0.9,
+        "distance_miles": 0.2,
         "nights": 2,
-        "property_id": "ChkQ7PDLxZSg2J1NGg0vZy8xMXpoNHg4djIzEAI",
-        "property_name": "Ampio appartamento 6 ospiti - 2 camere - Vicino al Centro - ZTL Free - Two-Bedroom Apartment",
-        "rating": 4.3,
+        "property_id": "ChkQiLOfl6S6rfR6Gg0vZy8xMXdxN3g5c3F6EAI",
+        "property_name": "Moderna in Centro con Vista",
+        "rating": 4.15,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 389.0
+        "total_price": 390.0
       }
     },
     "greece-summer|Athens, Greece|2027-06-05|2027-06-09": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-05",
         "check_out": "2027-06-09",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Attiki%20metro%20vintagy%202%20bedroom%20Athens%2C%20Greece&checkin=2027-06-05&checkout=2027-06-09",
+        "deep_link": "https://www.google.com/travel/search?q=Miylios%20Luxury%20Athens%20Center%20Athens%2C%20Greece&checkin=2027-06-05&checkout=2027-06-09",
         "destination": "Athens, Greece",
-        "distance_miles": 1.8,
+        "distance_miles": 1.7,
         "nights": 4,
-        "property_id": "ChkQk4-h37nDqph0Gg0vZy8xMXo1cG10ZGg4EAI",
-        "property_name": "Attiki metro vintagy 2 bedroom",
-        "rating": 4.6,
+        "property_id": "ChoQodSjlfj75tXYARoNL2cvMTF4NXRkczE5ZxAC",
+        "property_name": "Miylios Luxury Athens Center",
+        "rating": 5.0,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 461.0
+        "total_price": 407.0
       }
     },
     "greece-summer|Naxos, Greece|2027-06-09|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-09",
         "check_out": "2027-06-14",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Cledari%20Plaka%20Appartments%20Naxos%2C%20Greece&checkin=2027-06-09&checkout=2027-06-14",
+        "deep_link": "https://www.google.com/travel/search?q=Lovely%20Apartment%20for%206Ppl%20%2C%202%20BDRM%20%2C%20in%20Naxos%20%2C%20private%20patio%20Naxos%2C%20Greece&checkin=2027-06-09&checkout=2027-06-14",
         "destination": "Naxos, Greece",
-        "distance_miles": 4.3,
+        "distance_miles": 0.4,
         "nights": 5,
-        "property_id": "ChkQ_-Sj0OSf6eBoGg0vZy8xMV8xMzhfc2drEAI",
-        "property_name": "Cledari Plaka Appartments",
-        "rating": 4.45,
+        "property_id": "ChkQvvXNzeCA2rNzGg0vZy8xMW53NTZoY3N0EAI",
+        "property_name": "Lovely Apartment for 6Ppl , 2 BDRM , in Naxos , private patio",
+        "rating": 4.834483,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 683.0
+        "total_price": 787.0
       }
     },
     "greece-summer|Spata, Greece|2027-06-14|2027-06-15": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -207,32 +207,32 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 234.0
+        "total_price": 236.0
       }
     },
     "london-summer|London, UK|2027-06-05|2027-06-11": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-05",
         "check_out": "2027-06-11",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Apartment%20with%20Balcony%20Near%20Imperial%20Wharf%20London%2C%20UK&checkin=2027-06-05&checkout=2027-06-11",
+        "deep_link": "https://www.google.com/travel/search?q=West%20Kensington%202BR%20%7C%201-Min%20Tube%20%7C%20Heathrow%20Direct%20London%2C%20UK&checkin=2027-06-05&checkout=2027-06-11",
         "destination": "London, UK",
-        "distance_miles": 1.5,
+        "distance_miles": 1.4,
         "nights": 6,
-        "property_id": "ChoQ3dy5krDAiO7TARoNL2cvMTFwMl95X2N3XxAC",
-        "property_name": "Apartment with Balcony Near Imperial Wharf",
-        "rating": 4.5,
+        "property_id": "ChkQ2oGb95yT6YwpGg0vZy8xMXpfXzI0dHZkEAI",
+        "property_name": "West Kensington 2BR | 1-Min Tube | Heathrow Direct",
+        "rating": 5.0,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1793.0
+        "total_price": 2004.0
       }
     },
     "london-summer|Manchester Airport, UK|2027-06-13|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -249,74 +249,58 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 4.0,
-        "total_price": 284.0
+        "total_price": 250.0
       }
     },
     "london-summer|York, UK|2027-06-11|2027-06-13": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-11",
         "check_out": "2027-06-13",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=3%20Hampden%20Street%20%C2%B7%20Stylish%2C%20Central%202-Bed%20York%20Terrace%20with%20Parking%20-%20Pass%20the%20Keys%20York%2C%20UK&checkin=2027-06-11&checkout=2027-06-13",
+        "deep_link": "https://www.google.com/travel/search?q=York%20city%20centre%20apartment%20%26%20coffeehouse%20York%2C%20UK&checkin=2027-06-11&checkout=2027-06-13",
         "destination": "York, UK",
-        "distance_miles": 0.5,
+        "distance_miles": 0.8,
         "nights": 2,
-        "property_id": "ChkQ7qbv8OTTzM8PGg0vZy8xMXpkNzI2NHF6EAI",
-        "property_name": "3 Hampden Street \u00b7 Stylish, Central 2-Bed York Terrace with Parking - Pass the Keys",
-        "rating": 4.603846,
+        "property_id": "ChoQsofznYOutarUARoNL2cvMTFuYnp5azFxNxAC",
+        "property_name": "York city centre apartment & coffeehouse",
+        "rating": 4.6,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 580.0
+        "total_price": 522.0
       }
     },
     "milan-lake-como-summer|Ferno, Italy|2027-06-13|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-13",
         "check_out": "2027-06-14",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Foresteria%20Villa%20Ormeni%20Malpensa%20Ferno%2C%20Italy&checkin=2027-06-13&checkout=2027-06-14",
+        "deep_link": "https://www.google.com/travel/search?q=Hotel%20Villa%20delle%20Rose%20Malpensa%20-%20Novara%20Ferno%2C%20Italy&checkin=2027-06-13&checkout=2027-06-14",
         "destination": "Ferno, Italy",
-        "distance_miles": 1.8,
+        "distance_miles": 3.8,
         "nights": 1,
-        "property_id": "ChkI9oec-4i5gqtMGg0vZy8xMWMxcTRmYm1yEAE",
-        "property_name": "Foresteria Villa Ormeni Malpensa",
-        "rating": 4.3,
+        "property_id": "ChgI7O68_vPCw_XNARoLL2cvMXRtODc4ejMQAQ",
+        "property_name": "Hotel Villa delle Rose Malpensa - Novara",
+        "rating": 4.1,
         "refundable": null,
         "source": "google_hotels",
-        "stars": 3.0,
-        "total_price": 240.0
+        "stars": 4.0,
+        "total_price": 214.0
       }
     },
     "milan-lake-como-summer|Milan, Italy|2027-06-05|2027-06-09": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
-      "quote": {
-        "board_type": "",
-        "check_in": "2027-06-05",
-        "check_out": "2027-06-09",
-        "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Easylife%20-%20Milano%20-%20Curtatone%202%20-%20Porta%20Romana%20Milan%2C%20Italy&checkin=2027-06-05&checkout=2027-06-09",
-        "destination": "Milan, Italy",
-        "distance_miles": 0.8,
-        "nights": 4,
-        "property_id": "ChoQxsX71u26sJ6xARoNL2cvMTF5cV9iN2J4MhAC",
-        "property_name": "Easylife - Milano - Curtatone 2 - Porta Romana",
-        "rating": 4.0,
-        "refundable": null,
-        "source": "google_hotels",
-        "stars": null,
-        "total_price": 1059.0
-      }
+      "quote": null
     },
     "milan-lake-como-summer|Varenna, Italy|2027-06-09|2027-06-13": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -333,11 +317,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1386.0
+        "total_price": 1391.0
       }
     },
     "nashville-spring-break|Downtown Nashville, TN|2027-03-12|2027-03-16": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -354,11 +338,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 1155.0
+        "total_price": 1143.0
       }
     },
     "nice-riviera|Nice, France|2027-06-05|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -375,11 +359,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1219.0
+        "total_price": 1223.0
       }
     },
     "paris-versailles|Paris, France|2027-06-05|2027-06-09": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -396,11 +380,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1183.0
+        "total_price": 1178.0
       }
     },
     "paris-versailles|Roissy-en-France, France|2027-06-13|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -417,37 +401,21 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 4.0,
-        "total_price": 366.0
+        "total_price": 364.0
       }
     },
     "paris-versailles|Strasbourg, France|2027-06-11|2027-06-13": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
-      "quote": {
-        "board_type": "",
-        "check_in": "2027-06-11",
-        "check_out": "2027-06-13",
-        "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Le%20Faubourg%20-%20Apt%203%C3%A9toiles%2C%20Centre%20Ville%2C%20Calme%2C%20Spacieux%20Strasbourg%2C%20France&checkin=2027-06-11&checkout=2027-06-13",
-        "destination": "Strasbourg, France",
-        "distance_miles": 0.5,
-        "nights": 2,
-        "property_id": "ChkQ75-ztNLnq_8LGg0vZy8xMW1zdjd2OWhxEAI",
-        "property_name": "Le Faubourg - Apt 3\u00e9toiles, Centre Ville, Calme, Spacieux",
-        "rating": 4.122034,
-        "refundable": null,
-        "source": "google_hotels",
-        "stars": null,
-        "total_price": 401.0
-      }
+      "quote": null
     },
     "paris-versailles|Villages Nature Paris, Bailly-Romainvilliers, France|2027-06-09|2027-06-11": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": null
     },
     "portugal-azores-summer|Lagos, Portugal|2027-06-12|2027-06-14": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -464,32 +432,16 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 497.0
+        "total_price": 499.0
       }
     },
     "portugal-azores-summer|Lisbon, Portugal|2027-06-08|2027-06-12": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
-      "quote": {
-        "board_type": "",
-        "check_in": "2027-06-08",
-        "check_out": "2027-06-12",
-        "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=Charming%20Graca%2C%20river%20view%2C%20tram%2028%2C%204%20people%20Lisbon%2C%20Portugal&checkin=2027-06-08&checkout=2027-06-12",
-        "destination": "Lisbon, Portugal",
-        "distance_miles": 0.8,
-        "nights": 4,
-        "property_id": "ChkQ_JqKluSOw8crGg0vZy8xMWtqNW5qZ2NrEAI",
-        "property_name": "Charming Graca, river view, tram 28, 4 people",
-        "rating": 4.95,
-        "refundable": null,
-        "source": "google_hotels",
-        "stars": null,
-        "total_price": 467.0
-      }
+      "quote": null
     },
     "portugal-azores-summer|Parque das Na\u00e7\u00f5es, Lisbon, Portugal|2027-06-14|2027-06-15": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -506,11 +458,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 370.0
+        "total_price": 298.0
       }
     },
     "portugal-azores-summer|Porto, Portugal|2027-06-05|2027-06-08": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -527,11 +479,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 371.0
+        "total_price": 372.0
       }
     },
     "rome-summer|Rome, Italy|2027-06-05|2027-06-12": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -548,11 +500,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 939.0
+        "total_price": 936.0
       }
     },
     "san-diego-spring-break|San Diego, CA|2027-03-12|2027-03-18": {
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -569,11 +521,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1517.0
+        "total_price": 1526.0
       }
     },
     "smokies-spring-break|Gatlinburg, TN|2027-03-12|2027-03-16": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -594,7 +546,7 @@
       }
     },
     "socal-spring-break|Carlsbad, CA|2027-03-16|2027-03-18": {
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -611,11 +563,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": 3.0,
-        "total_price": 568.0
+        "total_price": 564.0
       }
     },
     "socal-spring-break|Long Beach, CA|2027-03-12|2027-03-16": {
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -632,11 +584,11 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 962.0
+        "total_price": 964.0
       }
     },
     "spain-barcelona-madrid|Barcelona, Spain|2027-06-05|2027-06-10": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
@@ -653,28 +605,28 @@
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 2123.0
+        "total_price": 2131.0
       }
     },
     "spain-barcelona-madrid|Madrid, Spain|2027-06-10|2027-06-15": {
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-26",
       "note": "",
       "quote": {
         "board_type": "",
         "check_in": "2027-06-10",
         "check_out": "2027-06-15",
         "currency": "USD",
-        "deep_link": "https://www.google.com/travel/search?q=%28TET263D%29%202%20bedroom%20apartment%20in%20the%20center%20of%20Madrid%20Madrid%2C%20Spain&checkin=2027-06-10&checkout=2027-06-15",
+        "deep_link": "https://www.google.com/travel/search?q=Alojamiento%20en%20el%20coraz%C3%B3n%20de%20Sol%20-%20A%20Madrid%2C%20Spain&checkin=2027-06-10&checkout=2027-06-15",
         "destination": "Madrid, Spain",
         "distance_miles": 0.1,
         "nights": 5,
-        "property_id": "ChkQscrcnf6v5v8zGg0vZy8xMW50aGpmanp6EAI",
-        "property_name": "(TET263D) 2 bedroom apartment in the center of Madrid",
-        "rating": 5.0,
+        "property_id": "ChkQ5LX8yI2Z1t4kGg0vZy8xMXpkajg1MHdtEAI",
+        "property_name": "Alojamiento en el coraz\u00f3n de Sol - A",
+        "rating": 4.0,
         "refundable": null,
         "source": "google_hotels",
         "stars": null,
-        "total_price": 1360.0
+        "total_price": 1181.0
       }
     }
   }

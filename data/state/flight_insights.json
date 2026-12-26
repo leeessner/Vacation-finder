@@ -1,7 +1,7 @@
 {
   "austria-bavaria-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 8180.0,
@@ -39,10 +39,10 @@
   },
   "belgium-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 8178.0,
+    "lowest": 8180.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -77,7 +77,7 @@
   },
   "florence-tuscany-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 8444.0,
@@ -115,10 +115,48 @@
   },
   "greece-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7919.0,
+    "lowest": 8397.0,
+    "outbound": [
+      {
+        "airline": "Lufthansa",
+        "arrive": "2027-06-05T07:25",
+        "depart": "2027-06-04T15:30",
+        "flight": "LH 449",
+        "from": "STL",
+        "from_name": "St. Louis Lambert International Airport",
+        "minutes": 535,
+        "plane": "Airbus A330",
+        "to": "FRA",
+        "to_name": "Frankfurt Airport"
+      },
+      {
+        "airline": "Lufthansa",
+        "arrive": "2027-06-05T13:20",
+        "depart": "2027-06-05T09:30",
+        "flight": "LH 1280",
+        "from": "FRA",
+        "from_name": "Frankfurt Airport",
+        "minutes": 170,
+        "plane": "Airbus A320",
+        "to": "ATH",
+        "to_name": "Athens International Airport \"Eleftherios Venizelos\""
+      }
+    ],
+    "return_": "2027-06-15",
+    "short_layovers": true,
+    "trip_id": "greece-summer",
+    "typical_high": null,
+    "typical_low": null
+  },
+  "london-summer": {
+    "airlines": [],
+    "checked_on": "2026-12-26",
+    "depart": "2027-06-04",
+    "level": "",
+    "lowest": 7942.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -134,51 +172,13 @@
       },
       {
         "airline": "Air Canada",
-        "arrive": "2027-06-05T10:10",
-        "depart": "2027-06-04T18:10",
-        "flight": "AC 898",
+        "arrive": "2027-06-05T06:30",
+        "depart": "2027-06-04T18:45",
+        "flight": "AC 864",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 540,
-        "plane": "Boeing 777",
-        "to": "ATH",
-        "to_name": "Athens International Airport \"Eleftherios Venizelos\""
-      }
-    ],
-    "return_": "2027-06-15",
-    "short_layovers": true,
-    "trip_id": "greece-summer",
-    "typical_high": null,
-    "typical_low": null
-  },
-  "london-summer": {
-    "airlines": [],
-    "checked_on": "2026-12-19",
-    "depart": "2027-06-04",
-    "level": "",
-    "lowest": 8168.0,
-    "outbound": [
-      {
-        "airline": "American",
-        "arrive": "2027-06-04T21:15",
-        "depart": "2027-06-04T17:46",
-        "flight": "AA 2196",
-        "from": "STL",
-        "from_name": "St. Louis Lambert International Airport",
-        "minutes": 149,
-        "plane": "Airbus A319",
-        "to": "PHL",
-        "to_name": "Philadelphia International Airport"
-      },
-      {
-        "airline": "American",
-        "arrive": "2027-06-05T10:20",
-        "depart": "2027-06-04T22:05",
-        "flight": "AA 728",
-        "from": "PHL",
-        "from_name": "Philadelphia International Airport",
-        "minutes": 435,
-        "plane": "Boeing 787",
+        "minutes": 405,
+        "plane": "Airbus A330",
         "to": "LHR",
         "to_name": "Heathrow Airport"
       }
@@ -191,7 +191,7 @@
   },
   "milan-lake-como-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 8284.0,
@@ -229,7 +229,7 @@
   },
   "nice-riviera": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 8621.0,
@@ -267,7 +267,7 @@
   },
   "paris-versailles": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 7344.0,
@@ -305,10 +305,10 @@
   },
   "portugal-azores-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7791.0,
+    "lowest": 7547.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -343,7 +343,7 @@
   },
   "rome-summer": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
     "lowest": 8344.0,
@@ -383,10 +383,10 @@
     "airlines": [
       "WN"
     ],
-    "checked_on": "2026-12-23",
+    "checked_on": "2026-12-26",
     "depart": "2027-03-12",
     "level": "",
-    "lowest": 3111.0,
+    "lowest": 3219.0,
     "outbound": [
       {
         "airline": "Southwest",
@@ -461,10 +461,10 @@
   },
   "spain-barcelona-madrid": {
     "airlines": [],
-    "checked_on": "2026-12-19",
+    "checked_on": "2026-12-26",
     "depart": "2027-06-04",
     "level": "",
-    "lowest": 7777.0,
+    "lowest": 7789.0,
     "outbound": [
       {
         "airline": "Air Canada",
@@ -481,12 +481,12 @@
       {
         "airline": "Air Canada",
         "arrive": "2027-06-05T08:00",
-        "depart": "2027-06-04T18:25",
+        "depart": "2027-06-04T18:35",
         "flight": "AC 822",
         "from": "YUL",
         "from_name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-        "minutes": 455,
-        "plane": "Airbus A330",
+        "minutes": 445,
+        "plane": "Boeing 787",
         "to": "BCN",
         "to_name": "Josep Tarradellas Barcelona-El Prat Airport"
       }

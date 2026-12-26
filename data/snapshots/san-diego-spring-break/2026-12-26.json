@@ -1,0 +1,104 @@
+{
+  "trip_id": "san-diego-spring-break",
+  "captured_at": "2026-12-26T18:33:24.960164+00:00",
+  "queries_made": 1,
+  "errors": [],
+  "quotes": [
+    {
+      "trip_id": "san-diego-spring-break",
+      "destination": "SAN",
+      "depart_date": "2027-03-12",
+      "return_date": "2027-03-18",
+      "nights": 6,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "SAN",
+        "depart_date": "2027-03-12",
+        "return_date": "2027-03-18",
+        "total_price": 2693.7,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "MDW",
+            "to_name": "Chicago Midway International Airport",
+            "depart": "2027-03-12T17:50",
+            "arrive": "2027-03-12T18:55",
+            "minutes": 65,
+            "airline": "Southwest",
+            "flight": "WN 133",
+            "plane": "Boeing 737MAX 8 Passenger"
+          },
+          {
+            "from": "MDW",
+            "from_name": "Chicago Midway International Airport",
+            "to": "SAN",
+            "to_name": "San Diego International Airport",
+            "depart": "2027-03-12T21:45",
+            "arrive": "2027-03-13T00:10",
+            "minutes": 265,
+            "airline": "Southwest",
+            "flight": "WN 4420",
+            "plane": "Boeing 737MAX 8 Passenger"
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "San Diego, CA",
+        "check_in": "2027-03-12",
+        "check_out": "2027-03-18",
+        "property_name": "10 Mins to the Beach, La Jolla and UCSD!",
+        "total_price": 1526.0,
+        "currency": "USD",
+        "property_id": "ChoQgZSdvo_LxsWTARoNL2cvMTF6NmJjc3B5YhAC",
+        "nights": 6,
+        "rating": 4.828794,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "https://www.google.com/travel/search?q=10%20Mins%20to%20the%20Beach%2C%20La%20Jolla%20and%20UCSD%21%20San%20Diego%2C%20CA&checkin=2027-03-12&checkout=2027-03-18",
+        "distance_miles": 3.8
+      },
+      "ground_cost": 3100.0,
+      "ground_notes": "Plan's fixed costs: minivan, Legoland, the zoo, parking, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 2693.7,
+      "lodging_cost": 1526.0,
+      "total_cost": 7319.7,
+      "is_complete": true,
+      "notes": [
+        "companion pass: one seat free (saves about 525; the companion pays about 11 in taxes)"
+      ]
+    },
+    {
+      "trip_id": "san-diego-spring-break",
+      "destination": "SAN",
+      "depart_date": "2027-03-13",
+      "return_date": "2027-03-19",
+      "nights": 6,
+      "currency": "USD",
+      "flight": null,
+      "lodging": null,
+      "ground_cost": 3100.0,
+      "ground_notes": "Plan's fixed costs: minivan, Legoland, the zoo, parking, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 0.0,
+      "lodging_cost": 0.0,
+      "total_cost": 3100.0,
+      "is_complete": false,
+      "notes": [
+        "no WN fare yet: this trip is priced by the weekly check only"
+      ]
+    }
+  ]
+}
