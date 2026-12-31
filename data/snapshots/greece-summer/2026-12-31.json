@@ -1,0 +1,225 @@
+{
+  "trip_id": "greece-summer",
+  "captured_at": "2026-12-31T20:43:46.678629+00:00",
+  "queries_made": 3,
+  "errors": [
+    "hotel prices unavailable: hotel prices are re-checked each Sat"
+  ],
+  "quotes": [
+    {
+      "trip_id": "greece-summer",
+      "destination": "ATH \u2192 JNX \u2192 AAH",
+      "depart_date": "2027-06-05",
+      "return_date": "2027-06-15",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "ATH",
+        "depart_date": "2027-06-04",
+        "return_date": "2027-06-15",
+        "total_price": 8397.0,
+        "currency": "USD",
+        "carriers": [],
+        "stops_out": null,
+        "stops_back": null,
+        "source": "google_flights_weekly",
+        "deep_link": "",
+        "outbound": [
+          {
+            "airline": "Lufthansa",
+            "arrive": "2027-06-05T07:25",
+            "depart": "2027-06-04T15:30",
+            "flight": "LH 449",
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "minutes": 535,
+            "plane": "Airbus A330",
+            "to": "FRA",
+            "to_name": "Frankfurt Airport"
+          },
+          {
+            "airline": "Lufthansa",
+            "arrive": "2027-06-05T13:20",
+            "depart": "2027-06-05T09:30",
+            "flight": "LH 1280",
+            "from": "FRA",
+            "from_name": "Frankfurt Airport",
+            "minutes": 170,
+            "plane": "Airbus A320",
+            "to": "ATH",
+            "to_name": "Athens International Airport \"Eleftherios Venizelos\""
+          }
+        ]
+      },
+      "lodging": {
+        "destination": "ATH \u2192 JNX \u2192 AAH",
+        "check_in": "2027-06-05",
+        "check_out": "2027-06-15",
+        "property_name": "Miylios Luxury Athens Center (4n) + Lovely Apartment for 6Ppl , 2 BDRM , in Naxos , private patio (5n) + country & sea (1n)",
+        "total_price": 1430.0,
+        "currency": "USD",
+        "property_id": "",
+        "nights": 10,
+        "rating": 4.5,
+        "stars": null,
+        "board_type": "",
+        "refundable": null,
+        "source": "google_hotels",
+        "deep_link": "",
+        "distance_miles": null
+      },
+      "ground_cost": 2950.0,
+      "ground_notes": "Plan's fixed costs: sites, ferries or flights to Naxos, island car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8397.0,
+      "lodging_cost": 1430.0,
+      "total_cost": 12777.0,
+      "is_complete": true,
+      "notes": [
+        "airfare from this week's Google Flights check (the free daily check found none for this route)",
+        "hotel price checked 5 day(s) ago",
+        "hotel price checked 5 day(s) ago",
+        "hotel price checked 5 day(s) ago"
+      ]
+    },
+    {
+      "trip_id": "greece-summer",
+      "destination": "ATH \u2192 JNX \u2192 AAH",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-01",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "ATH",
+        "depart_date": "2027-06-20",
+        "return_date": "2027-07-01",
+        "total_price": 8448.0,
+        "currency": "USD",
+        "carriers": [
+          "American",
+          "Condor"
+        ],
+        "stops_out": 2,
+        "stops_back": null,
+        "source": "google_flights_extra_stop",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20STL%20on%202027-06-20%20through%202027-07-01",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "ORD",
+            "to_name": "Chicago O'Hare International Airport",
+            "depart": "2027-06-20T17:03",
+            "arrive": "2027-06-20T18:44",
+            "minutes": 101,
+            "airline": "",
+            "flight": "",
+            "plane": "Embraer 175"
+          },
+          {
+            "from": "ORD",
+            "from_name": "Chicago O'Hare International Airport",
+            "to": "FRA",
+            "to_name": "Frankfurt Airport",
+            "depart": "2027-06-20T20:20",
+            "arrive": "2027-06-21T11:50",
+            "minutes": 510,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A330-900neo"
+          },
+          {
+            "from": "FRA",
+            "from_name": "Frankfurt Airport",
+            "to": "ATH",
+            "to_name": "Athens International Airport \"Eleftherios Venizelos\"",
+            "depart": "2027-06-21T15:00",
+            "arrive": "2027-06-21T18:45",
+            "minutes": 165,
+            "airline": "",
+            "flight": "",
+            "plane": "Airbus A320neo"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 2950.0,
+      "ground_notes": "Plan's fixed costs: sites, ferries or flights to Naxos, island car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8448.0,
+      "lodging_cost": 0.0,
+      "total_cost": 11398.0,
+      "is_complete": false,
+      "notes": [
+        "airfare allows one more stop than your limit \u2014 none was found within it",
+        "no lodging price yet for Athens, Greece, Naxos, Greece, Athens airport hotel"
+      ]
+    },
+    {
+      "trip_id": "greece-summer",
+      "destination": "ATH \u2192 JNX \u2192 AAH",
+      "depart_date": "2027-07-07",
+      "return_date": "2027-07-17",
+      "nights": 10,
+      "currency": "USD",
+      "flight": {
+        "origin": "STL",
+        "destination": "ATH",
+        "depart_date": "2027-07-06",
+        "return_date": "2027-07-17",
+        "total_price": 8568.0,
+        "currency": "USD",
+        "carriers": [
+          "United"
+        ],
+        "stops_out": 1,
+        "stops_back": null,
+        "source": "google_flights_scaled",
+        "deep_link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20STL%20on%202027-07-06%20through%202027-07-17",
+        "outbound": [
+          {
+            "from": "STL",
+            "from_name": "St. Louis Lambert International Airport",
+            "to": "IAD",
+            "to_name": "Dulles International Airport",
+            "depart": "2027-07-06T13:00",
+            "arrive": "2027-07-06T16:06",
+            "minutes": 126,
+            "airline": "",
+            "flight": "",
+            "plane": "Bombardier Regional Jet 550"
+          },
+          {
+            "from": "IAD",
+            "from_name": "Dulles International Airport",
+            "to": "ATH",
+            "to_name": "Athens International Airport \"Eleftherios Venizelos\"",
+            "depart": "2027-07-06T17:20",
+            "arrive": "2027-07-07T10:00",
+            "minutes": 580,
+            "airline": "",
+            "flight": "",
+            "plane": "Boeing 787"
+          }
+        ]
+      },
+      "lodging": null,
+      "ground_cost": 2950.0,
+      "ground_notes": "Plan's fixed costs: sites, ferries or flights to Naxos, island car, food",
+      "travel_mode": "air",
+      "flights_expected": true,
+      "flight_cost": 8568.0,
+      "lodging_cost": 0.0,
+      "total_cost": 11518.0,
+      "is_complete": false,
+      "notes": [
+        "airfare estimated: a smaller party's fare scaled to yours (Google's page lists no fares for the whole party here)",
+        "no lodging price yet for Athens, Greece, Naxos, Greece, Athens airport hotel"
+      ]
+    }
+  ]
+}
