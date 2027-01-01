@@ -3,6 +3,10 @@
     "last_fired": "2026-10-22",
     "last_price": 950.0
   },
+  "austria-bavaria-summer:cheap_percentile": {
+    "last_fired": "2027-01-01",
+    "last_price": 18070.0
+  },
   "belgium-summer:all_time_low": {
     "last_fired": "2026-10-31",
     "last_price": 12152.0
