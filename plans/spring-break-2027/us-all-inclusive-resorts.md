@@ -72,3 +72,26 @@ Ask **Mohonk** and **C Lazy U** for quotes for the exact dates and all four
 ages (Mohonk: 855-883-3798; C Lazy U: 970-887-3344). If one is in the
 running, it can go into the tracker as a fixed-estimate stay with its flights
 tracked on Southwest and the companion pass, as the Munich resort is.
+
+## Breakdown, with Omni Amelia Island added (January 1, 2027)
+
+The same rules for every resort, so the totals compare:
+
+- **Food:** $0 where meals are included. Where they aren't, **$450 a day
+  for six** in resort restaurants (about $75 a person), for 3 days. Plus
+  **$150 for travel-day meals** everywhere. Alcohol isn't counted.
+- **Flights:** Southwest round trip at about $250–300 a seat, **five paid
+  seats** (the companion pass), plus about $11 of taxes for the companion.
+  Rock Creek has no Southwest, so all six seats are paid, at about $600.
+- **Fees** are each resort's resort fee, service charge and taxes on the
+  stay.
+
+| Resort (3 nights unless noted) | Stay | Resort fees, service, tax | Food | Extras | Travel | **Total** |
+|---|---:|---:|---:|---:|---:|---:|
+| **Mohonk Mountain House, NY** | $5,340: room 1, two adults plus two kids at $765 + 2 × $125; room 2 at $765 for the 5- and 3-year-old | $640 (~12% tax) | $150: 3 meals a day + tea included | $0: most activities included | $1,850: flights $1,510 + car and tolls $340 (LGA, 1¾ h) | **~$7,980** |
+| **Skytop Lodge, PA** | $2,400: 2 rooms × $400, room only | $460 (resort fee + ~11% tax) | $1,500: not included | $100 | $1,850: flights $1,510 + car $340 | **~$6,310** |
+| **Omni Amelia Island, FL** (new) | $3,300: 2 rooms × $550 | $740: $56 resort fee per room a night + ~12% tax | $1,500: not included (a villa with a kitchen would cut this) | $280: kids' camp (optional) + parking $80 | $1,810: flights to JAX $1,510 + car $300 (45 min) | **~$7,630** |
+| **The Lodge at Sea Island, GA** | $5,400: 2 rooms × $900 | $1,000: resort fee + ~13% tax | $1,500: not included | $300: Camp Cloister (optional) | $1,850: flights to JAX $1,510 + car $340 (1¼ h) | **~$10,050** |
+| **C Lazy U Ranch, CO** | $9,840: 2 adults × $700 + 4 children × $470, a night | $2,460 (20% resort fee + ~5% tax) | $150: all meals included | $0: riding, tubing, skating, kids' program included | $1,600: flights to DEN $1,260 + car $340 (2 h) | **~$14,050** |
+| **Blackberry Farm, TN** | $10,050: 2 cottage suites × $1,300 + 3 children 4+ × $250 (under 4 free), a night | $3,490 (20% service + ~14.75% tax) | $150: meals included (dinner on arrival to breakfast on departure) | $400: guided activities, Camp Blackberry | $200: drive, about 7½ h each way | **~$14,290** |
+| **The Ranch at Rock Creek, MT** (4 nights) | $30,400: 2 adults × $2,000 + 4 children × $900, a night | $7,600 (~25% service and tax) | $150: all meals included | $0: skiing and activities included | $3,600: 6 seats to Missoula (no Southwest) | **~$41,750** |
